@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cyen1de.github.io/second-thought-financial/sitemap.xml
