@@ -1,0 +1,755 @@
+/* ==========================================================================
+   Second Thought Financial — UI Components
+   Buttons, Cards, Testimonials, Accordions, Tables, Callouts, Back-to-Top
+   ========================================================================== */
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: 0.75rem 1.375rem;
+  font-family: var(--font-body);
+  font-size: var(--text-btn);
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast),
+    border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.btn-primary {
+  background-color: var(--color-navy);
+  color: var(--color-cream);
+  border-color: var(--color-navy);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-navy-hover);
+  border-color: var(--color-navy-hover);
+  color: var(--color-white);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-bronze);
+  border-color: var(--color-bronze);
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-bronze);
+  color: var(--color-white);
+}
+
+/* High-contrast Primary CTA for Deep Navy surfaces (Navy text on Warm Gold) */
+.btn-gold {
+  background-color: var(--color-gold);
+  color: var(--color-navy) !important;
+  border-color: var(--color-gold);
+  text-decoration: none !important;
+}
+
+.btn-gold:hover {
+  background-color: var(--color-gold-hover);
+  border-color: var(--color-gold-hover);
+  color: var(--color-navy-dark) !important;
+}
+
+/* Secondary Outline CTA for Deep Navy surfaces */
+.btn-outline-light {
+  background-color: transparent;
+  color: var(--color-cream) !important;
+  border-color: rgba(245, 242, 235, 0.55);
+  text-decoration: none !important;
+}
+
+.btn-outline-light:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold) !important;
+}
+
+.btn-sm {
+  padding: 0.55rem 1rem;
+  font-size: var(--text-table-th);
+}
+
+/* Elevated White Card Base */
+.card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ==========================================================================
+   NerdWallet-Inspired 3x3 Topic Grid Cards
+   ========================================================================== */
+
+.topic-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8) var(--space-6) var(--space-6);
+  text-decoration: none;
+  color: var(--color-charcoal);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base), box-shadow var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.topic-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-bronze);
+  color: var(--color-charcoal);
+}
+
+.topic-card-arrow {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-4);
+  font-size: 1.1rem;
+  line-height: 1;
+  color: var(--color-slate);
+  transition: transform var(--transition-fast), color var(--transition-fast);
+}
+
+.topic-card:hover .topic-card-arrow {
+  color: var(--color-bronze);
+  transform: translate(2px, -2px);
+}
+
+.topic-card-icon {
+  width: 60px;
+  height: 60px;
+  margin-bottom: var(--space-4);
+  object-fit: contain;
+}
+
+.topic-card-title {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin: 0 0 var(--space-2);
+}
+
+.topic-card-desc {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--color-charcoal);
+  margin: 0;
+}
+
+/* ==========================================================================
+   Testimonial Cards (Three-Column Elevated White Cards)
+   ========================================================================== */
+
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8) var(--space-6);
+  box-shadow: var(--shadow-md);
+}
+
+.testimonial-quote-mark {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  line-height: 0.7;
+  color: var(--color-bronze);
+  margin-bottom: var(--space-4);
+  user-select: none;
+}
+
+.testimonial-quote {
+  font-size: var(--text-body);
+  line-height: 1.65;
+  color: var(--color-charcoal);
+  margin: 0 0 var(--space-6);
+  flex: 1 0 auto;
+}
+
+.testimonial-author {
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin: 0 0 var(--space-1);
+}
+
+.testimonial-role {
+  font-size: var(--text-label);
+  font-weight: 500;
+  color: var(--color-slate);
+  margin: 0;
+}
+
+/* ==========================================================================
+   Blog Landing Cards & Related Article Cards (Ready for Phase 3)
+   ========================================================================== */
+
+.blog-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--color-charcoal);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base), box-shadow var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.blog-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-bronze);
+  color: var(--color-charcoal);
+}
+
+.blog-card-body {
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+}
+
+.category-pill {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 0.25rem 0.75rem;
+  background-color: var(--color-cream);
+  color: var(--color-navy);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-label);
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+}
+
+.blog-card-title {
+  font-family: var(--font-heading);
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--color-navy);
+  margin: 0 0 var(--space-3);
+}
+
+.blog-card-excerpt {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--color-charcoal);
+  margin: 0 0 var(--space-4);
+  flex: 1 0 auto;
+}
+
+.blog-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-top: auto;
+  font-size: var(--text-label);
+}
+
+.blog-card-date {
+  color: var(--color-slate);
+  font-weight: 500;
+}
+
+.blog-card-cta {
+  color: var(--color-bronze);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.blog-card:hover .blog-card-cta {
+  color: var(--color-navy);
+}
+
+.blog-card-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+/* Related Articles Cards (2-column bottom of blog posts) */
+.related-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--color-charcoal);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.related-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-bronze);
+}
+
+.related-card-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.related-card-body {
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+}
+
+.related-card-title {
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin: 0 0 var(--space-4);
+}
+
+.related-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  font-size: var(--text-label);
+  color: var(--color-slate);
+}
+
+.related-card-arrow {
+  color: var(--color-bronze);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Investopedia Key Takeaways Box & NerdWallet H2 Accent Bar
+   ========================================================================== */
+
+.key-takeaways {
+  position: relative;
+  background-color: var(--color-cream);
+  padding: var(--space-6) var(--space-6);
+  margin: var(--space-6) 0 var(--space-8);
+}
+
+.key-takeaways::before,
+.key-takeaways::after {
+  content: '';
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  pointer-events: none;
+}
+
+.key-takeaways::before {
+  top: 0;
+  left: 0;
+  border-top: 3px solid var(--color-bronze);
+  border-left: 3px solid var(--color-bronze);
+}
+
+.key-takeaways::after {
+  bottom: 0;
+  right: 0;
+  border-bottom: 3px solid var(--color-bronze);
+  border-right: 3px solid var(--color-bronze);
+}
+
+.key-takeaways-title {
+  font-family: var(--font-body);
+  font-size: var(--text-table-th);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-navy);
+  margin: 0 0 var(--space-3);
+}
+
+.article-body h2 {
+  border-left: 4px solid var(--color-bronze);
+  padding-left: var(--space-4);
+  margin-top: var(--space-10);
+  margin-bottom: var(--space-4);
+}
+
+.article-body h2:first-child {
+  margin-top: 0;
+}
+
+/* ==========================================================================
+   Callouts, Philosophy Box, Founder Headshot & Step Cards
+   ========================================================================== */
+
+.callout {
+  background-color: var(--color-cream);
+  border-left: 4px solid var(--color-bronze);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: var(--space-5) var(--space-6);
+  margin: var(--space-6) 0;
+}
+
+.callout-title {
+  font-family: var(--font-body);
+  font-size: var(--text-table-th);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-navy);
+  margin: 0 0 var(--space-2);
+}
+
+.philosophy-box {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-left: 5px solid var(--color-bronze);
+  border-radius: var(--radius-md);
+  padding: var(--space-6) var(--space-8);
+  margin-top: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.philosophy-box p {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: var(--color-navy);
+}
+
+/* Founder Headshot Frame (Tight Portrait Crop) */
+.founder-photo-wrap {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-3);
+  box-shadow: var(--shadow-md);
+  max-width: 320px;
+}
+
+.founder-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 18%;
+  border-radius: var(--radius-md);
+}
+
+.founder-caption {
+  padding: var(--space-3) var(--space-2) var(--space-1);
+  text-align: center;
+}
+
+.founder-caption strong {
+  display: block;
+  color: var(--color-navy);
+  font-size: var(--text-body);
+}
+
+.founder-caption span {
+  font-size: var(--text-label);
+  color: var(--color-slate);
+}
+
+/* Experience Cards (About Page) */
+.experience-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.experience-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-2);
+  margin-bottom: var(--space-1);
+}
+
+.experience-title {
+  margin: 0;
+  font-size: var(--text-h4);
+}
+
+.experience-date {
+  font-size: var(--text-label);
+  font-weight: 600;
+  color: var(--color-bronze);
+  background-color: var(--color-bronze-tint);
+  padding: 0.2rem 0.65rem;
+  border-radius: var(--radius-pill);
+}
+
+.experience-org {
+  font-size: var(--text-table-th);
+  font-style: italic;
+  color: var(--color-slate);
+  margin: 0 0 var(--space-4);
+}
+
+/* Services 5-Step Process */
+.steps-list {
+  list-style: none;
+  margin: var(--space-8) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-5);
+}
+
+.step-card {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.step-number {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--color-navy);
+  color: var(--color-cream);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 1.125rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step-kicker {
+  font-size: var(--text-label);
+  font-weight: 600;
+  color: var(--color-bronze);
+  margin: 0 0 var(--space-1);
+}
+
+.step-title {
+  margin: 0 0 var(--space-2);
+}
+
+@media (max-width: 560px) {
+  .step-card {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+}
+
+/* CTA Banner */
+.cta-banner {
+  background-color: var(--color-navy);
+  color: var(--color-cream);
+  border-radius: var(--radius-lg);
+  padding: var(--space-12) var(--space-8);
+  text-align: center;
+  box-shadow: var(--shadow-md);
+}
+
+.cta-banner h2 {
+  color: var(--color-cream);
+  margin-bottom: var(--space-3);
+}
+
+.cta-banner p {
+  color: rgba(245, 242, 235, 0.9);
+  max-width: 60ch;
+  margin: 0 auto var(--space-6);
+}
+
+.cta-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-4);
+}
+
+/* ==========================================================================
+   Tables (Sentence-Case Headers, Responsive Scroll Wrapper)
+   ========================================================================== */
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  margin: var(--space-5) 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+thead {
+  background-color: var(--color-cream);
+  border-bottom: 2px solid var(--color-border);
+}
+
+th {
+  font-family: var(--font-body);
+  font-size: var(--text-table-th);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  color: var(--color-navy);
+  padding: var(--space-4) var(--space-5);
+}
+
+td {
+  font-size: var(--text-body);
+  font-variant-numeric: tabular-nums;
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--color-border-subtle);
+  vertical-align: top;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background-color: rgba(245, 242, 235, 0.45);
+}
+
+/* ==========================================================================
+   Native <details> Accordions (Resource Guides)
+   ========================================================================== */
+
+.accordion-group {
+  display: grid;
+  gap: var(--space-4);
+  margin: var(--space-6) 0;
+}
+
+.accordion-item {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.accordion-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: var(--space-5) var(--space-6);
+  font-family: var(--font-body);
+  font-size: var(--text-h4);
+  font-weight: 600;
+  color: var(--color-navy);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  background-color: var(--color-white);
+  transition: background-color var(--transition-fast);
+}
+
+.accordion-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-item summary:hover {
+  background-color: var(--color-cream);
+}
+
+.accordion-item summary::after {
+  content: '+';
+  font-size: 1.375rem;
+  font-weight: 500;
+  color: var(--color-bronze);
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.accordion-item[open] summary {
+  background-color: var(--color-cream);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.accordion-item[open] summary::after {
+  content: '−';
+}
+
+.accordion-body {
+  padding: var(--space-6);
+}
+
+/* ==========================================================================
+   Floating Back-to-Top Button
+   ========================================================================== */
+
+.back-to-top {
+  position: fixed;
+  right: var(--space-6);
+  bottom: var(--space-6);
+  z-index: 150;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: var(--color-navy);
+  color: var(--color-cream);
+  border: 2px solid var(--color-gold);
+  box-shadow: var(--shadow-md);
+  font-size: 1.25rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity var(--transition-fast), transform var(--transition-fast),
+    visibility var(--transition-fast), background-color var(--transition-fast);
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background-color: var(--color-navy-hover);
+  color: var(--color-gold);
+}

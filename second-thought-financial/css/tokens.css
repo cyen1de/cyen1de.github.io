@@ -1,0 +1,85 @@
+/* ==========================================================================
+   Second Thought Financial — Design Tokens
+   Brand palette, typography scale, spacing, radii, and elevation
+   ========================================================================== */
+
+:root {
+  /* Brand Colors */
+  --color-navy: #192C46;
+  --color-navy-hover: #243D5E;
+  --color-navy-dark: #111F33;
+  --color-charcoal: #303640;
+  --color-bronze: #85601E;
+  --color-bronze-hover: #6D4E17;
+  --color-bronze-tint: rgba(133, 96, 30, 0.1);
+  --color-gold: #D6A34A;          /* Strictly on Deep Navy backgrounds only */
+  --color-gold-hover: #E2B45E;    /* Strictly on Deep Navy backgrounds only */
+  --color-cream: #F5F2EB;
+  --color-cream-alt: #EDE8DC;
+  --color-slate: #5A687C;
+  --color-white: #FFFFFF;
+
+  /* Status Colors (always paired with +/- or arrow icon) */
+  --color-positive: #2F6F4F;
+  --color-positive-bg: rgba(47, 111, 79, 0.1);
+  --color-negative: #A63D32;
+  --color-negative-bg: rgba(166, 61, 50, 0.1);
+
+  /* Borders */
+  --color-border: rgba(90, 104, 124, 0.3);
+  --color-border-subtle: rgba(90, 104, 124, 0.18);
+  --color-border-navy: rgba(245, 242, 235, 0.18);
+
+  /* Typography */
+  --font-logo: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --font-heading: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Type Scale */
+  --text-h1: 3rem;        /* 48px */
+  --text-h1-sm: 2.25rem;  /* 36px */
+  --text-h2: 2.25rem;     /* 36px */
+  --text-h2-sm: 1.75rem;  /* 28px */
+  --text-h3: 1.5rem;      /* 24px */
+  --text-h3-sm: 1.375rem; /* 22px */
+  --text-h4: 1.25rem;     /* 20px */
+  --text-h4-sm: 1.125rem; /* 18px */
+  --text-lead: 1.125rem;  /* 18px */
+  --text-body: 1rem;      /* 16px */
+  --text-btn: 0.9375rem;  /* 15px */
+  --text-table-th: 0.875rem; /* 14px */
+  --text-label: 0.8125rem;   /* 13px */
+
+  /* Spacing */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.25rem;  /* 20px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-10: 2.5rem;  /* 40px */
+  --space-12: 3rem;    /* 48px */
+  --space-16: 4rem;    /* 64px */
+  --space-20: 5rem;    /* 80px */
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(25, 44, 70, 0.06);
+  --shadow-md: 0 6px 20px rgba(25, 44, 70, 0.09);
+  --shadow-lg: 0 12px 32px rgba(25, 44, 70, 0.13);
+
+  /* Layout */
+  --container-max: 1160px;
+  --container-narrow: 760px;
+  --header-height: 76px;
+
+  /* Transitions */
+  --transition-fast: 160ms ease;
+  --transition-base: 220ms ease;
+}
