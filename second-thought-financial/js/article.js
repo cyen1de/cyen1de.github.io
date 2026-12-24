@@ -37,7 +37,22 @@
     var tocLinks = Array.prototype.slice.call(
       document.querySelectorAll('.article-toc-list a[href^="#"]')
     );
-    if (!tocLinks.length || typeof IntersectionObserver === 'undefined') {
+    if (!tocLinks.length) {
+      return;
+    }
+
+    // Auto-open target <details> accordion when clicked from TOC
+    tocLinks.forEach(function (link) {
+      link.addEventListener('click', function () {
+        var id = link.getAttribute('href').slice(1);
+        var target = document.getElementById(id);
+        if (target && target.tagName === 'DETAILS') {
+          target.open = true;
+        }
+      });
+    });
+
+    if (typeof IntersectionObserver === 'undefined') {
       return;
     }
 
