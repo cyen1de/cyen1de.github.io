@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Budgeting">
+  <title>Budgeting</title>
+  <g id="badge">
+    <rect x="2" y="2" width="146" height="146" rx="34" ry="34" fill="#F5F2EB" stroke="#CCCFD2" stroke-width="3.2"/>
+  </g>
+  <g id="icon">
+    <path d="M 75.00 27.50 A 47.50 47.50 0 0 1 75.00 122.50 L 75.00 94.00 A 19.00 19.00 0 0 0 75.00 56.00 Z" fill="#192C46"/>
+    <path d="M 75.00 122.50 A 47.50 47.50 0 0 1 29.82 60.32 L 56.93 69.13 A 19.00 19.00 0 0 0 75.00 94.00 Z" fill="#D6A34A"/>
+    <path d="M 29.82 60.32 A 47.50 47.50 0 0 1 75.00 27.50 L 75.00 56.00 A 19.00 19.00 0 0 0 56.93 69.13 Z" fill="#85601E"/>
+  </g>
+</svg>

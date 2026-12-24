@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Life After Graduation">
+  <title>Life After Graduation</title>
+  <g id="badge">
+    <rect x="2" y="2" width="146" height="146" rx="34" ry="34" fill="#F5F2EB" stroke="#CCCFD2" stroke-width="3.2"/>
+  </g>
+  <g id="icon">
+    <rect x="41" y="72" width="66" height="49" fill="#FFFFFF" stroke="#192C46" stroke-width="6" stroke-linejoin="miter"/>
+    <rect x="64" y="92" width="20" height="29" fill="#85601E" stroke="#192C46" stroke-width="5"/>
+    <polygon points="74,36 122,76 26,76" fill="#192C46"/>
+    <line x1="112" y1="39" x2="128" y2="55" stroke="#192C46" stroke-width="5.2" stroke-linecap="round"/>
+    <line x1="120" y1="47" x2="125" y2="42" stroke="#192C46" stroke-width="4.4" stroke-linecap="round"/>
+    <line x1="125" y1="52" x2="130" y2="47" stroke="#192C46" stroke-width="4.4" stroke-linecap="round"/>
+    <circle cx="104" cy="31" r="11" fill="#D6A34A" stroke="#192C46" stroke-width="4.8"/>
+  </g>
+</svg>

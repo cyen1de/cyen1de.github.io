@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Earning, Taxes &amp; First Paycheck">
+  <title>Earning, Taxes &amp; First Paycheck</title>
+  <g id="badge">
+    <rect x="2" y="2" width="146" height="146" rx="34" ry="34" fill="#F5F2EB" stroke="#CCCFD2" stroke-width="3.2"/>
+  </g>
+  <g id="icon">
+    <path d="M 38 28 L 91 28 L 112 49 L 112 117 A 7 7 0 0 1 105 124 L 38 124 A 7 7 0 0 1 31 117 L 31 35 A 7 7 0 0 1 38 28 Z" fill="#FFFFFF" stroke="#192C46" stroke-width="6.2" stroke-linejoin="round"/>
+    <path d="M 91 28 L 91 48 L 112 48" fill="none" stroke="#192C46" stroke-width="5.2" stroke-linejoin="round"/>
+    <line x1="50" y1="64" x2="92" y2="64" stroke="#192C46" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="50" y1="77" x2="92" y2="77" stroke="#192C46" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="75" cy="105" r="19" fill="#D6A34A" stroke="#192C46" stroke-width="5"/>
+    <g transform="translate(75,105) scale(1.0)" fill="none" stroke="#192C46" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="0" y1="-10.5" x2="0" y2="10.5" stroke-width="2.6"/>
+      <path d="M 4.6 -5.4 C 4.2 -7.4 2.2 -8.2 0 -8.2 C -2.8 -8.2 -4.8 -6.8 -4.8 -4.4 C -4.8 -1.8 -2.4 -1.0 0.4 -0.3 C 3.4 0.4 5.4 1.4 5.4 4.3 C 5.4 7.0 3.0 8.4 0 8.4 C -2.6 8.4 -4.6 7.3 -5.2 5.3" stroke-width="2.9"/>
+    </g>
+  </g>
+</svg>

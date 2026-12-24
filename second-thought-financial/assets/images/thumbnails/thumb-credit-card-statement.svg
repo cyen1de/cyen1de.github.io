@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="How to Read a Credit Card Statement">
+  <title>How to Read a Credit Card Statement</title>
+  <defs>
+    <pattern id="dotStatement" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.4" fill="#D8D2C5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="640" height="360" fill="#F5F2EB"/>
+  <rect width="640" height="360" fill="url(#dotStatement)"/>
+
+  <!-- Subtle concentric halo behind centerpiece -->
+  <circle cx="320" cy="182" r="138" fill="#EAE4D7" opacity="0.55"/>
+  <circle cx="320" cy="182" r="102" fill="#FFFFFF" opacity="0.65"/>
+
+  <!-- Subtle decorative accent shapes -->
+  <circle cx="118" cy="86" r="10" fill="#D6A34A" opacity="0.35"/>
+  <circle cx="534" cy="268" r="14" fill="#192C46" opacity="0.1"/>
+  <path d="M 516 78 L 516 96 M 507 87 L 525 87" stroke="#D6A34A" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 122 256 L 122 270 M 115 263 L 129 263" stroke="#192C46" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Ground baseline -->
+  <line x1="158" y1="268" x2="482" y2="268" stroke="#192C46" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Statement Document -->
+  <g>
+    <rect x="218" y="84" width="176" height="184" rx="14" fill="#FFFFFF" stroke="#192C46" stroke-width="6.5"/>
+    <!-- Navy header bar inside statement -->
+    <path d="M 218 98 A 14 14 0 0 1 232 84 L 380 84 A 14 14 0 0 1 394 98 L 394 118 L 218 118 Z" fill="#192C46"/>
+    <line x1="240" y1="101" x2="314" y2="101" stroke="#D6A34A" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="368" cy="101" r="6" fill="#FFFFFF" opacity="0.8"/>
+
+    <!-- Statement summary rows -->
+    <!-- Row 1 (highlighted balance / due date row in soft gold) -->
+    <rect x="236" y="134" width="140" height="28" rx="7" fill="#F3E5C8" stroke="#D6A34A" stroke-width="2.5"/>
+    <line x1="248" y1="148" x2="310" y2="148" stroke="#192C46" stroke-width="5.5" stroke-linecap="round"/>
+    <line x1="336" y1="148" x2="364" y2="148" stroke="#85601E" stroke-width="5.5" stroke-linecap="round"/>
+
+    <!-- Row 2 -->
+    <line x1="242" y1="184" x2="312" y2="184" stroke="#192C46" stroke-width="5" stroke-linecap="round"/>
+    <line x1="336" y1="184" x2="366" y2="184" stroke="#5E6A7A" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Row 3 -->
+    <line x1="242" y1="210" x2="298" y2="210" stroke="#192C46" stroke-width="5" stroke-linecap="round"/>
+    <line x1="336" y1="210" x2="366" y2="210" stroke="#5E6A7A" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Row 4 -->
+    <line x1="242" y1="236" x2="306" y2="236" stroke="#192C46" stroke-width="5" stroke-linecap="round"/>
+    <line x1="336" y1="236" x2="366" y2="236" stroke="#D6A34A" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Magnifying Glass inspecting statement (bottom-right) -->
+  <g>
+    <!-- Handle -->
+    <line x1="418" y1="226" x2="458" y2="264" stroke="#192C46" stroke-width="14" stroke-linecap="round"/>
+    <line x1="422" y1="230" x2="454" y2="260" stroke="#85601E" stroke-width="6" stroke-linecap="round"/>
+    <!-- Lens ring -->
+    <circle cx="386" cy="194" r="44" fill="#FFFFFF" fill-opacity="0.88" stroke="#192C46" stroke-width="7"/>
+    <circle cx="386" cy="194" r="33" fill="#F3E5C8" opacity="0.6"/>
+    <!-- Highlighted '$' inside lens -->
+    <g transform="translate(386,194) scale(1.45)" fill="none" stroke="#192C46" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="0" y1="-10.5" x2="0" y2="10.5" stroke-width="2.6"/>
+      <path d="M 4.6 -5.4 C 4.2 -7.4 2.2 -8.2 0 -8.2 C -2.8 -8.2 -4.8 -6.8 -4.8 -4.4 C -4.8 -1.8 -2.4 -1.0 0.4 -0.3 C 3.4 0.4 5.4 1.4 5.4 4.3 C 5.4 7.0 3.0 8.4 0 8.4 C -2.6 8.4 -4.6 7.3 -5.2 5.3" stroke-width="2.9"/>
+    </g>
+  </g>
+</svg>

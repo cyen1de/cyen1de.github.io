@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Managing Debt">
+  <title>Managing Debt</title>
+  <g id="badge">
+    <rect x="2" y="2" width="146" height="146" rx="34" ry="34" fill="#F5F2EB" stroke="#CCCFD2" stroke-width="3.2"/>
+  </g>
+  <g id="icon">
+    <path d="M 28 120 L 28 46 Q 28 42 32 42 L 42.5 42 Q 46.5 42 46.5 46 L 46.5 120 Z" fill="#192C46"/>
+    <path d="M 56.5 120 L 56.5 66 Q 56.5 62 60.5 62 L 71.0 62 Q 75.0 62 75.0 66 L 75.0 120 Z" fill="#85601E"/>
+    <path d="M 85 120 L 85 86 Q 85 82 89 82 L 99.5 82 Q 103.5 82 103.5 86 L 103.5 120 Z" fill="#D6A34A"/>
+    <path d="M 113 120 L 113 105 Q 113 101 117 101 L 124.5 101 Q 128.5 101 128.5 105 L 128.5 120 Z" fill="#5E6A7A"/>
+    <line x1="21" y1="120.5" x2="129.5" y2="120.5" stroke="#192C46" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="37" cy="34" r="2.7" fill="#192C46"/>
+    <circle cx="50" cy="34" r="2.7" fill="#192C46"/>
+    <circle cx="63" cy="34" r="2.7" fill="#192C46"/>
+    <circle cx="76" cy="34" r="2.7" fill="#192C46"/>
+    <circle cx="89" cy="34" r="2.7" fill="#192C46"/>
+    <circle cx="102" cy="34" r="2.7" fill="#192C46"/>
+    <path d="M 107 24 L 121 34 L 107 44" fill="none" stroke="#192C46" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

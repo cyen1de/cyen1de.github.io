@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Investing &amp; Retirement">
+  <title>Investing &amp; Retirement</title>
+  <g id="badge">
+    <rect x="2" y="2" width="146" height="146" rx="34" ry="34" fill="#F5F2EB" stroke="#CCCFD2" stroke-width="3.2"/>
+  </g>
+  <g id="icon">
+    <ellipse cx="75" cy="114.5" rx="31" ry="11.5" fill="#D6A34A" stroke="#192C46" stroke-width="4.8"/>
+    <ellipse cx="75" cy="101.5" rx="26.5" ry="10.2" fill="#85601E" stroke="#192C46" stroke-width="4.8"/>
+    <ellipse cx="75" cy="89" rx="21.5" ry="9" fill="#D6A34A" stroke="#192C46" stroke-width="4.8"/>
+    <line x1="75" y1="88" x2="75" y2="56" stroke="#192C46" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M 75 58 C 63 57 55 48 56 36 C 56 34 58 33 60 34 C 69 38 74 47 75 58 Z" fill="#192C46"/>
+    <path d="M 75 58 C 87 57 95 48 94 36 C 94 34 92 33 90 34 C 81 38 76 47 75 58 Z" fill="#192C46"/>
+  </g>
+</svg>

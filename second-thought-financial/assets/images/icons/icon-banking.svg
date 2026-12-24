@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Banking">
+  <title>Banking</title>
+  <g id="badge">
+    <rect x="2" y="2" width="146" height="146" rx="34" ry="34" fill="#F5F2EB" stroke="#CCCFD2" stroke-width="3.2"/>
+  </g>
+  <g id="icon">
+    <polygon points="75,28 31,61 119,61" fill="#D6A34A" stroke="#192C46" stroke-width="6.2" stroke-linejoin="round"/>
+    <rect x="28" y="59" width="94" height="9.5" rx="4.75" fill="#192C46"/>
+    <rect x="38.5" y="72" width="10" height="41" rx="1.5" fill="#192C46"/>
+    <rect x="59.5" y="72" width="10" height="41" rx="1.5" fill="#192C46"/>
+    <rect x="80.5" y="72" width="10" height="41" rx="1.5" fill="#192C46"/>
+    <rect x="101.5" y="72" width="10" height="41" rx="1.5" fill="#192C46"/>
+    <rect x="25" y="114" width="100" height="10" rx="5" fill="#192C46"/>
+  </g>
+</svg>

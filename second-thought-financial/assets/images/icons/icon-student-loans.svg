@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Student Loans">
+  <title>Student Loans</title>
+  <g id="badge">
+    <rect x="2" y="2" width="146" height="146" rx="34" ry="34" fill="#F5F2EB" stroke="#CCCFD2" stroke-width="3.2"/>
+  </g>
+  <g id="icon">
+    <path d="M 48 63 L 102 63 L 96 92 L 54 92 Z" fill="#85601E" stroke="#192C46" stroke-width="5" stroke-linejoin="round"/>
+    <polygon points="75,33 127,57 75,75 23,57" fill="#192C46"/>
+    <path d="M 103 65 C 108 72 108 82 102 89" fill="none" stroke="#192C46" stroke-width="4.2" stroke-linecap="round"/>
+    <circle cx="101" cy="94" r="6.5" fill="#D6A34A" stroke="#192C46" stroke-width="3.8"/>
+    <circle cx="75" cy="119" r="17" fill="#D6A34A" stroke="#192C46" stroke-width="4.8"/>
+    <g transform="translate(75,119) scale(0.9)" fill="none" stroke="#192C46" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="0" y1="-10.5" x2="0" y2="10.5" stroke-width="2.6"/>
+      <path d="M 4.6 -5.4 C 4.2 -7.4 2.2 -8.2 0 -8.2 C -2.8 -8.2 -4.8 -6.8 -4.8 -4.4 C -4.8 -1.8 -2.4 -1.0 0.4 -0.3 C 3.4 0.4 5.4 1.4 5.4 4.3 C 5.4 7.0 3.0 8.4 0 8.4 C -2.6 8.4 -4.6 7.3 -5.2 5.3" stroke-width="2.9"/>
+    </g>
+  </g>
+</svg>

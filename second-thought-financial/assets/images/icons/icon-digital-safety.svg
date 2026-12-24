@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Identity Theft, Scams &amp; Safety">
+  <title>Identity Theft, Scams &amp; Safety</title>
+  <g id="badge">
+    <rect x="2" y="2" width="146" height="146" rx="34" ry="34" fill="#F5F2EB" stroke="#CCCFD2" stroke-width="3.2"/>
+  </g>
+  <g id="icon">
+    <path d="M 75 20 L 120 39 L 120 71 C 120 100 98 119 75 130 C 52 119 30 100 30 71 L 30 39 Z" fill="#FFFFFF" stroke="#192C46" stroke-width="6.2" stroke-linejoin="round"/>
+    <path d="M 63 75 L 63 63 A 12 12 0 0 1 87 63 L 87 75" fill="none" stroke="#192C46" stroke-width="5.5" stroke-linecap="round"/>
+    <rect x="57" y="74" width="36" height="27" rx="5" fill="#D6A34A" stroke="#192C46" stroke-width="4.8"/>
+    <circle cx="75" cy="87.5" r="3.6" fill="#192C46"/>
+  </g>
+</svg>

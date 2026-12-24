@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Do Teens Have to File Taxes?">
+  <title>Do Teens Have to File Taxes?</title>
+  <defs>
+    <pattern id="dotTaxes" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.4" fill="#D8D2C5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="640" height="360" fill="#F5F2EB"/>
+  <rect width="640" height="360" fill="url(#dotTaxes)"/>
+
+  <!-- Subtle concentric halo behind centerpiece -->
+  <circle cx="320" cy="182" r="138" fill="#EAE4D7" opacity="0.55"/>
+  <circle cx="320" cy="182" r="102" fill="#FFFFFF" opacity="0.65"/>
+
+  <!-- Subtle decorative accent shapes -->
+  <circle cx="118" cy="86" r="10" fill="#D6A34A" opacity="0.35"/>
+  <circle cx="534" cy="268" r="14" fill="#192C46" opacity="0.1"/>
+  <path d="M 516 78 L 516 96 M 507 87 L 525 87" stroke="#D6A34A" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 122 256 L 122 270 M 115 263 L 129 263" stroke="#192C46" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Ground baseline -->
+  <line x1="158" y1="268" x2="482" y2="268" stroke="#192C46" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Folded-Corner Tax Form (left-center) -->
+  <g>
+    <path d="M 206 84 L 314 84 L 352 122 L 352 256 A 12 12 0 0 1 340 268 L 206 268 A 12 12 0 0 1 194 256 L 194 96 A 12 12 0 0 1 206 84 Z" fill="#FFFFFF" stroke="#192C46" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M 314 84 L 314 122 L 352 122" fill="#F5F2EB" stroke="#192C46" stroke-width="5.8" stroke-linejoin="round"/>
+    <!-- Form header boxes (W-2 style layout) -->
+    <rect x="216" y="138" width="52" height="26" rx="5" fill="#F3E5C8" stroke="#192C46" stroke-width="3.8"/>
+    <rect x="278" y="138" width="52" height="26" rx="5" fill="#F5F2EB" stroke="#192C46" stroke-width="3.8"/>
+    <!-- Form lines -->
+    <line x1="218" y1="186" x2="328" y2="186" stroke="#192C46" stroke-width="5" stroke-linecap="round"/>
+    <line x1="218" y1="206" x2="306" y2="206" stroke="#5E6A7A" stroke-width="5" stroke-linecap="round"/>
+    <line x1="218" y1="226" x2="286" y2="226" stroke="#5E6A7A" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Mini Calculator (right foreground) -->
+  <g transform="translate(342, 148)">
+    <rect x="6" y="8" width="104" height="120" rx="14" fill="#192C46" opacity="0.12"/>
+    <rect x="0" y="0" width="104" height="120" rx="14" fill="#192C46" stroke="#192C46" stroke-width="5"/>
+    <!-- Screen -->
+    <rect x="14" y="14" width="76" height="28" rx="6" fill="#F5F2EB"/>
+    <line x1="48" y1="28" x2="78" y2="28" stroke="#192C46" stroke-width="5" stroke-linecap="round"/>
+    <!-- Keypad buttons -->
+    <rect x="14" y="54" width="20" height="16" rx="4" fill="#FFFFFF"/>
+    <rect x="42" y="54" width="20" height="16" rx="4" fill="#FFFFFF"/>
+    <rect x="70" y="54" width="20" height="16" rx="4" fill="#D6A34A"/>
+    <rect x="14" y="76" width="20" height="16" rx="4" fill="#FFFFFF"/>
+    <rect x="42" y="76" width="20" height="16" rx="4" fill="#FFFFFF"/>
+    <rect x="70" y="76" width="20" height="38" rx="4" fill="#D6A34A"/>
+    <rect x="14" y="98" width="48" height="16" rx="4" fill="#85601E"/>
+  </g>
+
+  <!-- Floating Gold '$' Coin (top right) -->
+  <g>
+    <circle cx="436" cy="112" r="27" fill="#D6A34A" stroke="#192C46" stroke-width="5.5"/>
+    <g transform="translate(436,112) scale(1.3)" fill="none" stroke="#192C46" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="0" y1="-10.5" x2="0" y2="10.5" stroke-width="2.6"/>
+      <path d="M 4.6 -5.4 C 4.2 -7.4 2.2 -8.2 0 -8.2 C -2.8 -8.2 -4.8 -6.8 -4.8 -4.4 C -4.8 -1.8 -2.4 -1.0 0.4 -0.3 C 3.4 0.4 5.4 1.4 5.4 4.3 C 5.4 7.0 3.0 8.4 0 8.4 C -2.6 8.4 -4.6 7.3 -5.2 5.3" stroke-width="2.9"/>
+    </g>
+  </g>
+</svg>
