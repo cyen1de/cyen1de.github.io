@@ -62,13 +62,13 @@
     if (!document.querySelector('link[data-stf-chat-css]')) {
       var link = document.createElement('link');
       link.rel = 'stylesheet';
-      link.href = root + 'css/chat-widget.css?v=4';
+      link.href = root + 'css/chat-widget.css?v=5';
       link.setAttribute('data-stf-chat-css', 'true');
       document.head.appendChild(link);
     }
     if (!document.querySelector('script[data-stf-chat-js]')) {
       var script = document.createElement('script');
-      script.src = root + 'js/chat-widget.js?v=4';
+      script.src = root + 'js/chat-widget.js?v=5';
       script.defer = true;
       script.setAttribute('data-stf-chat-js', 'true');
       document.body.appendChild(script);
