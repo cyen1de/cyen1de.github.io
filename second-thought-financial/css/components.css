@@ -402,8 +402,29 @@
   margin-bottom: var(--space-4);
 }
 
-.article-body h2:first-child {
+.article-body > h2:first-child {
   margin-top: 0;
+}
+
+.article-body > section {
+  margin-top: var(--space-10);
+}
+
+.article-body > section:first-child {
+  margin-top: 0;
+}
+
+.article-body > section > h2:first-child {
+  margin-top: 0;
+}
+
+.article-body h3 {
+  margin-top: var(--space-6);
+  margin-bottom: var(--space-3);
+}
+
+.article-body > section > :last-child {
+  margin-bottom: 0;
 }
 
 /* ==========================================================================
