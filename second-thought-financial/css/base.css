@@ -184,8 +184,8 @@ li:last-child {
 a {
   color: var(--color-bronze);
   text-decoration: underline;
-  text-underline-offset: 3px;
-  text-decoration-thickness: 1.5px;
+  text-underline-offset: auto;
+  text-decoration-thickness: 1px;
   overflow-wrap: break-word;
   transition: color var(--transition-fast);
 }
