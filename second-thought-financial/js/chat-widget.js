@@ -25,7 +25,9 @@
   ];
 
   var QUEUE_STORAGE_KEY = 'stf_chat_starter_queue_v1';
-  var SCROLL_COMPACT_THRESHOLD = 150;
+  var SCROLL_COMPACT_DOWN = 160;
+  var SCROLL_EXPAND_UP = 100;
+  var isCompact = false;
   var conversationHistory = [];
   var isOpen = false;
   var isLoading = false;
@@ -417,8 +419,14 @@
 
   function updateLauncherCompactState() {
     if (!launcherBtn) return;
-    var isScrolled = window.scrollY > SCROLL_COMPACT_THRESHOLD;
-    launcherBtn.classList.toggle('is-compact', isScrolled);
+    var y = window.scrollY;
+    if (!isCompact && y > SCROLL_COMPACT_DOWN) {
+      isCompact = true;
+      launcherBtn.classList.add('is-compact');
+    } else if (isCompact && y < SCROLL_EXPAND_UP) {
+      isCompact = false;
+      launcherBtn.classList.remove('is-compact');
+    }
   }
 
   function openChat() {
@@ -568,7 +576,7 @@
     resetBtn = document.getElementById('stf-chat-reset');
     closeBtn = document.getElementById('stf-chat-close');
 
-    // Scroll listener for compact circular icon state (> 150px)
+    // Scroll listener for compact circular icon state (> 160px)
     window.addEventListener('scroll', updateLauncherCompactState, { passive: true });
     updateLauncherCompactState();
 

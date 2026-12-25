@@ -14,13 +14,14 @@
 /* Floating Launcher Button (Deep Navy + Warm Gold Accent) */
 .stf-chat-launcher {
   position: relative;
+  box-sizing: border-box;
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 0.55rem;
+  justify-content: flex-start;
+  width: 112px;
   height: 48px;
-  min-width: 48px;
-  padding: 0 1.15rem;
+  padding: 0;
+  gap: 0;
   border-radius: 999px;
   background-color: var(--color-navy, #192C46);
   color: var(--color-cream, #F5F2EB);
@@ -32,16 +33,16 @@
   line-height: 1;
   white-space: nowrap;
   cursor: pointer;
-  transition: width 0.24s ease, padding 0.24s ease, gap 0.24s ease,
-    transform 0.18s ease, background-color 0.18s ease,
-    box-shadow 0.18s ease, color 0.18s ease;
+  transition: width 0.35s cubic-bezier(0.25, 0.1, 0.25, 1),
+    background-color 0.2s ease,
+    box-shadow 0.2s ease,
+    color 0.2s ease;
 }
 
 .stf-chat-launcher:hover {
   background-color: var(--color-navy-hover, #243C5E);
   color: var(--color-white, #FFFFFF);
-  transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(17, 31, 51, 0.3);
+  box-shadow: 0 10px 26px rgba(17, 31, 51, 0.28);
 }
 
 .stf-chat-launcher:focus-visible {
@@ -52,6 +53,7 @@
 .stf-chat-launcher-icon {
   width: 20px;
   height: 20px;
+  margin-left: 12px;
   flex-shrink: 0;
   color: var(--color-gold, #D6A34A);
 }
@@ -59,21 +61,22 @@
 .stf-chat-launcher-label {
   display: inline-block;
   max-width: 64px;
+  margin-left: 8px;
   overflow: hidden;
   opacity: 1;
-  transition: max-width 0.24s ease, opacity 0.18s ease;
+  transition: opacity 0.16s ease,
+    max-width 0.35s cubic-bezier(0.25, 0.1, 0.25, 1),
+    margin-left 0.35s cubic-bezier(0.25, 0.1, 0.25, 1);
 }
 
-/* Compact 48x48 Circular Icon State (after scrolling > 150px) */
+/* Compact 48x48 Circular Icon State (after scrolling > 160px) */
 .stf-chat-launcher.is-compact {
   width: 48px;
-  height: 48px;
-  padding: 0;
-  gap: 0;
 }
 
 .stf-chat-launcher.is-compact .stf-chat-launcher-label {
   max-width: 0;
+  margin-left: 0;
   opacity: 0;
 }
 
@@ -83,7 +86,7 @@
   position: absolute;
   right: calc(100% + 10px);
   top: 50%;
-  transform: translateY(-50%) translateX(4px);
+  transform: translateY(-50%);
   padding: 0.35rem 0.65rem;
   border-radius: 8px;
   background-color: var(--color-navy, #192C46);
@@ -97,27 +100,25 @@
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+  transition: opacity 0.18s ease, visibility 0.18s ease;
 }
 
 .stf-chat-launcher.is-compact:hover::before,
 .stf-chat-launcher.is-compact:focus-visible::before {
   opacity: 1;
   visibility: visible;
-  transform: translateY(-50%) translateX(0);
 }
 
 /* Default to compact 48x48 circular icon on screens narrower than 1280px */
 @media (max-width: 1279px) {
   .stf-chat-launcher {
     width: 48px;
-    height: 48px;
-    padding: 0;
-    gap: 0;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
   }
 
   .stf-chat-launcher-label {
     max-width: 0;
+    margin-left: 0;
     opacity: 0;
   }
 
@@ -125,7 +126,6 @@
   .stf-chat-launcher:focus-visible::before {
     opacity: 1;
     visibility: visible;
-    transform: translateY(-50%) translateX(0);
   }
 }
 
