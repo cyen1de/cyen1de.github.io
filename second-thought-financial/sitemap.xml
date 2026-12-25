@@ -2,67 +2,112 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://cyen1de.github.io/second-thought-financial/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://cyen1de.github.io/second-thought-financial/about.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cyen1de.github.io/second-thought-financial/services.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://cyen1de.github.io/second-thought-financial/resources/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://cyen1de.github.io/second-thought-financial/resources/index.html</loc>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://cyen1de.github.io/second-thought-financial/resources/banking.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cyen1de.github.io/second-thought-financial/resources/taxes-paycheck.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cyen1de.github.io/second-thought-financial/resources/budgeting.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cyen1de.github.io/second-thought-financial/resources/credit.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cyen1de.github.io/second-thought-financial/resources/student-loans.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://cyen1de.github.io/second-thought-financial/resources/managing-debt.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://cyen1de.github.io/second-thought-financial/resources/taxes-paycheck.html</loc>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cyen1de.github.io/second-thought-financial/resources/investing-retirement.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cyen1de.github.io/second-thought-financial/resources/digital-safety.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://cyen1de.github.io/second-thought-financial/resources/college-financial-aid.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyen1de.github.io/second-thought-financial/resources/insurance-risk.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyen1de.github.io/second-thought-financial/resources/major-purchases.html</loc>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cyen1de.github.io/second-thought-financial/resources/life-after-graduation.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyen1de.github.io/second-thought-financial/blog/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cyen1de.github.io/second-thought-financial/blog/youth-banking.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyen1de.github.io/second-thought-financial/blog/hysa.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyen1de.github.io/second-thought-financial/blog/first-credit-card.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyen1de.github.io/second-thought-financial/blog/credit-card-statement.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyen1de.github.io/second-thought-financial/blog/second-credit-card.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyen1de.github.io/second-thought-financial/blog/teens-and-taxes.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyen1de.github.io/second-thought-financial/blog/roth-ira.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyen1de.github.io/second-thought-financial/blog/capital-one-shopping.html</loc>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 </urlset>

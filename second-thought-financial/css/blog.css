@@ -1,0 +1,173 @@
+/* ==========================================================================
+   Second Thought Financial - Blog-Specific Styles (css/blog.css)
+   Modular extensions for blog figures, screenshots, charts, and card layouts.
+   ========================================================================== */
+
+.blog-figure {
+  margin: var(--space-6, 1.5rem) 0;
+  padding: var(--space-4, 1rem);
+  background: var(--color-white, #FFFFFF);
+  border: 1px solid var(--color-border, #D6DCE5);
+  border-radius: var(--radius-md, 12px);
+}
+
+.blog-figure--chart {
+  padding: var(--space-5, 1.25rem);
+}
+
+.blog-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: var(--radius-sm, 8px);
+}
+
+.blog-figure--compact img {
+  max-width: 520px;
+}
+
+.blog-figure figcaption {
+  margin-top: var(--space-3, 0.75rem);
+  font-size: var(--text-sm, 0.875rem);
+  color: var(--color-slate, #5A687C);
+  text-align: center;
+  line-height: 1.5;
+}
+
+.blog-figure-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4, 1rem);
+  margin: var(--space-6, 1.5rem) 0;
+}
+
+.blog-figure-grid .blog-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Credit Card Feature Cards (second-credit-card.html) */
+.credit-card-feature {
+  background: var(--color-white, #FFFFFF);
+  border: 1px solid var(--color-border, #D6DCE5);
+  border-radius: var(--radius-md, 12px);
+  padding: var(--space-5, 1.25rem);
+  margin: var(--space-6, 1.5rem) 0;
+  box-shadow: 0 2px 10px rgba(25, 44, 70, 0.05);
+}
+
+.credit-card-header {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: var(--space-5, 1.25rem);
+  align-items: center;
+  padding-bottom: var(--space-4, 1rem);
+  margin-bottom: var(--space-4, 1rem);
+  border-bottom: 1px solid var(--color-border, #D6DCE5);
+}
+
+.credit-card-art {
+  margin: 0;
+}
+
+.credit-card-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(25, 44, 70, 0.14);
+}
+
+.credit-card-heading h4 {
+  margin: 0 0 var(--space-1, 0.25rem);
+  font-family: var(--font-heading, 'DM Serif Display', Georgia, serif);
+  font-size: 1.35rem;
+  line-height: 1.25;
+  color: var(--color-navy, #192C46);
+}
+
+.credit-card-tagline {
+  margin: 0 0 var(--space-2, 0.5rem);
+  font-weight: 600;
+  color: var(--color-bronze, #85601E);
+  font-size: 0.95rem;
+}
+
+.credit-card-fee {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-navy, #192C46);
+  background: var(--color-cream, #F5F2EB);
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border, #D6DCE5);
+}
+
+.credit-card-feature ul {
+  margin-top: 0;
+  margin-bottom: var(--space-3, 0.75rem);
+}
+
+.credit-card-feature p:last-child {
+  margin-bottom: 0;
+}
+
+/* Sign-Up Links List */
+.blog-links-list {
+  list-style: none;
+  padding-left: 0;
+  margin: var(--space-4, 1rem) 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2, 0.5rem);
+}
+
+.blog-links-list li {
+  margin: 0;
+}
+
+/* Related Articles Section */
+.related-articles {
+  margin-top: var(--space-10, 2.5rem);
+  padding-top: var(--space-8, 2rem);
+  border-top: 1px solid var(--color-border, #D6DCE5);
+}
+
+.related-articles h2 {
+  margin-top: 0;
+  margin-bottom: var(--space-5, 1.25rem);
+  border: none;
+  padding: 0;
+}
+
+.related-card-thumb {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.blog-card-thumb {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .blog-figure-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .credit-card-header {
+    grid-template-columns: 1fr;
+    gap: var(--space-4, 1rem);
+  }
+
+  .credit-card-art img {
+    max-width: 240px;
+  }
+}
