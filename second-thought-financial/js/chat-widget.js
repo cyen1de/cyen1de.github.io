@@ -106,7 +106,7 @@
 
   function sanitizeUrl(url) {
     var trimmed = String(url || '').trim();
-    if (/^(https?:\/\/|\/|\.\.\/|[a-zA-Z0-9_-]+\/)/.test(trimmed)) {
+    if (/^(https?:\/\/|mailto:|\/|\.\.\/|[a-zA-Z0-9_-]+\/)/.test(trimmed)) {
       return trimmed;
     }
     return null;
@@ -177,10 +177,15 @@
         continue;
       }
 
+      var headingMatch = line.match(/^#{1,4}\s+(.*)$/);
       var ulMatch = line.match(/^[-*•]\s+(.*)$/);
       var olMatch = line.match(/^\d+\.\s+(.*)$/);
 
-      if (ulMatch) {
+      if (headingMatch) {
+        flushParagraph();
+        closeLists();
+        html.push('<h4 class="stf-chat-heading">' + formatInlineMarkdown(headingMatch[1]) + '</h4>');
+      } else if (ulMatch) {
         flushParagraph();
         if (inOl) {
           html.push('</ol>');
@@ -219,7 +224,17 @@
     }
   }
 
-  function appendMessageBubble(role, text) {
+  function scrollToBubbleStart(bubble) {
+    if (!messagesEl || !bubble) return;
+    var targetTop = Math.max(0, bubble.offsetTop - 12);
+    if (typeof messagesEl.scrollTo === 'function') {
+      messagesEl.scrollTo({ top: targetTop, behavior: 'smooth' });
+    } else {
+      messagesEl.scrollTop = targetTop;
+    }
+  }
+
+  function appendMessageBubble(role, text, scrollMode) {
     var bubble = document.createElement('div');
     bubble.className = 'stf-chat-msg stf-chat-msg--' + (role === 'user' ? 'user' : 'bot');
     if (role === 'user') {
@@ -228,7 +243,12 @@
       bubble.innerHTML = renderMarkdown(text);
     }
     messagesEl.appendChild(bubble);
-    scrollToBottom();
+
+    if (scrollMode === 'top') {
+      scrollToBubbleStart(bubble);
+    } else if (scrollMode !== 'none') {
+      scrollToBottom();
+    }
     return bubble;
   }
 
@@ -347,7 +367,7 @@
           role: 'model',
           parts: [{ text: replyText }]
         });
-        appendMessageBubble('model', replyText);
+        appendMessageBubble('model', replyText, 'top');
       })
       .catch(function () {
         removeTypingIndicator();
@@ -360,7 +380,7 @@
       .finally(function () {
         setLoadingState(false);
         if (isOpen && inputEl) {
-          inputEl.focus();
+          inputEl.focus({ preventScroll: true });
         }
       });
   }
@@ -377,7 +397,7 @@
       resetBtn.hidden = false;
     }
 
-    appendMessageBubble('user', text);
+    appendMessageBubble('user', text, 'bottom');
     sendToBackend(text, false);
   }
 
@@ -386,13 +406,13 @@
     conversationHistory = [];
     hasUserChatted = false;
     messagesEl.innerHTML = '';
-    appendMessageBubble('model', GREETING);
+    appendMessageBubble('model', GREETING, 'none');
     messagesEl.appendChild(startersEl);
     renderStarterChips();
     if (resetBtn) {
       resetBtn.hidden = true;
     }
-    scrollToBottom();
+    messagesEl.scrollTop = 0;
   }
 
   function updateLauncherCompactState() {
@@ -416,9 +436,11 @@
 
     setTimeout(function () {
       if (inputEl && !inputEl.disabled) {
-        inputEl.focus();
+        inputEl.focus({ preventScroll: true });
       }
-      scrollToBottom();
+      if (!hasUserChatted) {
+        messagesEl.scrollTop = 0;
+      }
     }, 60);
   }
 
@@ -429,7 +451,7 @@
     panelEl.setAttribute('aria-hidden', 'true');
     launcherBtn.setAttribute('aria-expanded', 'false');
     document.body.classList.remove('stf-chat-open');
-    launcherBtn.focus();
+    launcherBtn.focus({ preventScroll: true });
   }
 
   function buildWidget() {
@@ -502,7 +524,7 @@
     startersEl.setAttribute('aria-label', 'Suggested starter questions');
 
     // Initial Greeting
-    appendMessageBubble('model', GREETING);
+    appendMessageBubble('model', GREETING, 'none');
     messagesEl.appendChild(startersEl);
 
     // Composer + Disclaimer

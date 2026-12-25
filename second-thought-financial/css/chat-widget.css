@@ -249,6 +249,7 @@
 
 /* Messages Area */
 .stf-chat-messages {
+  position: relative;
   flex: 1 1 auto;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
@@ -290,6 +291,19 @@
   color: var(--color-negative, #A63D32);
   border: 1px solid rgba(166, 61, 50, 0.28);
   border-bottom-left-radius: 4px;
+}
+
+.stf-chat-heading {
+  margin: 0.65rem 0 0.3rem;
+  font-family: var(--font-body, 'Inter', sans-serif);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--color-navy, #192C46);
+}
+
+.stf-chat-heading:first-child {
+  margin-top: 0;
 }
 
 .stf-chat-msg p {
