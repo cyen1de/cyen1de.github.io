@@ -525,6 +525,35 @@
   text-underline-offset: 3px;
 }
 
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.site-footer a.footer-social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  background-color: rgba(255, 255, 255, 0.06);
+  color: var(--color-white);
+  text-decoration: none;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.site-footer a.footer-social-btn:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+  border-color: var(--color-gold);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
 .footer-disclaimer {
   padding-top: var(--space-6);
   font-size: var(--text-label);
