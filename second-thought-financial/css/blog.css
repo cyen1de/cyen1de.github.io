@@ -11,23 +11,26 @@
   justify-content: space-between;
   gap: var(--space-4, 1rem);
   margin-bottom: var(--space-8, 2rem);
-  padding: var(--space-4, 1rem) var(--space-5, 1.25rem);
-  background-color: var(--color-cream, #F5F2EB);
+  padding: 1rem 1.35rem;
+  background-color: var(--color-white, #FFFFFF);
   border: 1px solid var(--color-border, #D6DCE5);
+  border-left: 4px solid var(--color-gold, #D6A34A);
   border-radius: var(--radius-md, 12px);
+  box-shadow: 0 2px 10px rgba(25, 44, 70, 0.06);
 }
 
 .blog-filter-control {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: var(--space-3, 0.75rem);
+  gap: 0.85rem;
 }
 
 .blog-filter-label {
   font-family: var(--font-body, 'Inter', sans-serif);
-  font-size: var(--text-table-th, 0.9rem);
+  font-size: 0.92rem;
   font-weight: 600;
+  letter-spacing: 0.01em;
   color: var(--color-navy, #192C46);
   white-space: nowrap;
 }
@@ -38,38 +41,45 @@
   -moz-appearance: none;
   min-width: 240px;
   min-height: 44px;
-  padding: 0.6rem 2.5rem 0.6rem 0.95rem;
+  padding: 0.6rem 2.75rem 0.6rem 1rem;
   font-family: var(--font-body, 'Inter', sans-serif);
   font-size: 0.95rem;
   font-weight: 500;
   color: var(--color-navy, #192C46);
-  background-color: var(--color-white, #FFFFFF);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23192C46' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-color: var(--color-cream, #F5F2EB);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23192C46' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
-  background-position: right 0.85rem center;
+  background-position: right 0.9rem center;
   background-size: 16px 16px;
   border: 1.5px solid var(--color-border, #D6DCE5);
-  border-radius: var(--radius-sm, 8px);
+  border-radius: 10px;
   cursor: pointer;
   transition: border-color var(--transition-fast, 0.15s ease),
+    background-color var(--transition-fast, 0.15s ease),
     box-shadow var(--transition-fast, 0.15s ease);
 }
 
 .blog-filter-select:hover {
   border-color: var(--color-navy, #192C46);
+  background-color: var(--color-white, #FFFFFF);
 }
 
 .blog-filter-select:focus {
-  outline: 3px solid var(--color-gold, #D6A34A);
-  outline-offset: 2px;
+  outline: none;
   border-color: var(--color-navy, #192C46);
+  background-color: var(--color-white, #FFFFFF);
+  box-shadow: 0 0 0 3px rgba(214, 163, 74, 0.45);
 }
 
 .blog-filter-count {
   margin: 0;
-  font-size: var(--text-label, 0.875rem);
-  font-weight: 500;
-  color: var(--color-slate, #5A687C);
+  padding: 0.35rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-navy, #192C46);
+  background-color: var(--color-cream, #F5F2EB);
+  border: 1px solid rgba(25, 44, 70, 0.08);
+  border-radius: 999px;
 }
 
 .blog-card[hidden] {
@@ -246,6 +256,10 @@
   .blog-filter-select {
     width: 100%;
     min-width: 0;
+  }
+
+  .blog-filter-count {
+    align-self: flex-start;
   }
 
   .blog-figure-grid {

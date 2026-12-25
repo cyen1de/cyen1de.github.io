@@ -38,6 +38,11 @@
       return a.localeCompare(b, undefined, { sensitivity: 'base' });
     });
 
+    // Clear any non-default options before populating
+    while (select.options.length > 1) {
+      select.remove(1);
+    }
+
     // Populate dropdown options dynamically (preserving the default "All Topics" option)
     categories.forEach(function (category) {
       var option = document.createElement('option');
@@ -53,6 +58,8 @@
         var cardCategory = getCardCategory(card);
         var isMatch = selectedCategory === 'all' || cardCategory === selectedCategory;
         card.hidden = !isMatch;
+        card.style.display = isMatch ? '' : 'none';
+        card.setAttribute('aria-hidden', isMatch ? 'false' : 'true');
         if (isMatch) {
           visibleCount += 1;
         }
