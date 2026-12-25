@@ -1,6 +1,7 @@
 /* ==========================================================================
    Second Thought Financial — Shared Header & Footer Component Loader
-   Loads partials/header.html and partials/footer.html with depth-aware paths
+   Loads partials/header.html, partials/footer.html, and the AI chat widget
+   with depth-aware paths across all pages.
    ========================================================================== */
 
 (function () {
@@ -57,8 +58,26 @@
       });
   }
 
+  function loadChatWidget(root) {
+    if (!document.querySelector('link[data-stf-chat-css]')) {
+      var link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = root + 'css/chat-widget.css?v=1';
+      link.setAttribute('data-stf-chat-css', 'true');
+      document.head.appendChild(link);
+    }
+    if (!document.querySelector('script[data-stf-chat-js]')) {
+      var script = document.createElement('script');
+      script.src = root + 'js/chat-widget.js?v=1';
+      script.defer = true;
+      script.setAttribute('data-stf-chat-js', 'true');
+      document.body.appendChild(script);
+    }
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     var root = getRootPrefix();
+    loadChatWidget(root);
 
     Promise.all([
       loadPartial('site-header', 'partials/header.html', root, function (el) {
