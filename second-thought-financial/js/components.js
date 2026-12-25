@@ -1,11 +1,13 @@
 /* ==========================================================================
    Second Thought Financial — Shared Header & Footer Component Loader
    Loads partials/header.html, partials/footer.html, and the AI chat widget
-   with depth-aware paths across all pages.
+   with depth-aware paths and clean extensionless URLs across all pages.
    ========================================================================== */
 
 (function () {
   'use strict';
+
+  var IS_HTTP = window.location.protocol === 'http:' || window.location.protocol === 'https:';
 
   function getRootPrefix() {
     var root = document.body.getAttribute('data-root');
@@ -15,9 +17,61 @@
     return root.endsWith('/') ? root : root + '/';
   }
 
+  function cleanHref(href) {
+    if (!IS_HTTP || !href) return href;
+    if (/^(?:[a-z][a-z0-9+.-]*:|\/\/|#)/i.test(href)) return href;
+
+    var hashSplit = href.split('#');
+    var querySplit = hashSplit[0].split('?');
+    var path = querySplit[0];
+    var query = querySplit.length > 1 ? '?' + querySplit.slice(1).join('?') : '';
+    var hash = hashSplit.length > 1 ? '#' + hashSplit.slice(1).join('#') : '';
+
+    if (path === 'index.html') {
+      path = './';
+    } else if (path.endsWith('/index.html')) {
+      path = path.slice(0, -'index.html'.length);
+    } else if (path.endsWith('.html')) {
+      path = path.slice(0, -'.html'.length);
+    } else {
+      return href;
+    }
+
+    return path + query + hash;
+  }
+
+  function cleanAddressBar() {
+    if (!IS_HTTP || !window.history || typeof window.history.replaceState !== 'function') return;
+    var path = window.location.pathname;
+    var cleanPath = path;
+
+    if (path.endsWith('/index.html')) {
+      cleanPath = path.slice(0, -'index.html'.length);
+    } else if (path.endsWith('.html')) {
+      cleanPath = path.slice(0, -'.html'.length);
+    }
+
+    if (cleanPath !== path) {
+      window.history.replaceState(null, '', cleanPath + window.location.search + window.location.hash);
+    }
+  }
+
+  function cleanInternalLinks(container) {
+    if (!IS_HTTP || !container) return;
+    container.querySelectorAll('a[href]').forEach(function (link) {
+      var href = link.getAttribute('href');
+      var cleaned = cleanHref(href);
+      if (cleaned !== href) {
+        link.setAttribute('href', cleaned);
+      }
+    });
+  }
+
   function rewritePaths(container, root) {
     container.querySelectorAll('[data-root-href]').forEach(function (el) {
-      el.setAttribute('href', root + el.getAttribute('data-root-href'));
+      var raw = el.getAttribute('data-root-href');
+      var target = raw === '' ? (root || './') : root + raw;
+      el.setAttribute('href', cleanHref(target));
     });
 
     container.querySelectorAll('[data-root-src]').forEach(function (el) {
@@ -83,6 +137,9 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
+    cleanAddressBar();
+    cleanInternalLinks(document);
+
     var root = getRootPrefix();
     setFavicon(root);
     loadChatWidget(root);
