@@ -13,12 +13,14 @@
 
 /* Floating Launcher Button (Deep Navy + Warm Gold Accent) */
 .stf-chat-launcher {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.55rem;
-  height: 52px;
-  padding: 0 1.2rem;
+  height: 48px;
+  min-width: 48px;
+  padding: 0 1.15rem;
   border-radius: 999px;
   background-color: var(--color-navy, #192C46);
   color: var(--color-cream, #F5F2EB);
@@ -28,8 +30,10 @@
   font-size: 0.9375rem;
   font-weight: 600;
   line-height: 1;
+  white-space: nowrap;
   cursor: pointer;
-  transition: transform 0.18s ease, background-color 0.18s ease,
+  transition: width 0.24s ease, padding 0.24s ease, gap 0.24s ease,
+    transform 0.18s ease, background-color 0.18s ease,
     box-shadow 0.18s ease, color 0.18s ease;
 }
 
@@ -52,11 +56,90 @@
   color: var(--color-gold, #D6A34A);
 }
 
+.stf-chat-launcher-label {
+  display: inline-block;
+  max-width: 64px;
+  overflow: hidden;
+  opacity: 1;
+  transition: max-width 0.24s ease, opacity 0.18s ease;
+}
+
+/* Compact 48x48 Circular Icon State (after scrolling > 150px) */
+.stf-chat-launcher.is-compact {
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  gap: 0;
+}
+
+.stf-chat-launcher.is-compact .stf-chat-launcher-label {
+  max-width: 0;
+  opacity: 0;
+}
+
+/* Hover Tooltip ("Ask AI") when compact */
+.stf-chat-launcher::before {
+  content: attr(data-tooltip);
+  position: absolute;
+  right: calc(100% + 10px);
+  top: 50%;
+  transform: translateY(-50%) translateX(4px);
+  padding: 0.35rem 0.65rem;
+  border-radius: 8px;
+  background-color: var(--color-navy, #192C46);
+  color: var(--color-cream, #F5F2EB);
+  border: 1px solid var(--color-gold, #D6A34A);
+  box-shadow: 0 4px 14px rgba(17, 31, 51, 0.22);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+}
+
+.stf-chat-launcher.is-compact:hover::before,
+.stf-chat-launcher.is-compact:focus-visible::before {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(-50%) translateX(0);
+}
+
+/* Default to compact 48x48 circular icon on screens narrower than 1280px */
+@media (max-width: 1279px) {
+  .stf-chat-launcher {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    gap: 0;
+  }
+
+  .stf-chat-launcher-label {
+    max-width: 0;
+    opacity: 0;
+  }
+
+  .stf-chat-launcher:hover::before,
+  .stf-chat-launcher:focus-visible::before {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(-50%) translateX(0);
+  }
+}
+
+@media (hover: none) {
+  .stf-chat-launcher::before {
+    display: none;
+  }
+}
+
 /* Chat Panel */
 .stf-chat-panel {
   position: fixed;
   right: var(--space-6, 1.5rem);
-  bottom: calc(var(--space-6, 1.5rem) + 64px);
+  bottom: calc(var(--space-6, 1.5rem) + 60px);
   z-index: 260;
   width: 390px;
   max-width: calc(100vw - 2rem);
@@ -434,7 +517,7 @@
 
 /* Stack Back-to-Top cleanly above the Chat Launcher so they never collide */
 .back-to-top {
-  bottom: calc(var(--space-6, 1.5rem) + 64px);
+  bottom: calc(var(--space-6, 1.5rem) + 60px);
 }
 
 body.stf-chat-open .back-to-top {
@@ -443,21 +526,24 @@ body.stf-chat-open .back-to-top {
   pointer-events: none !important;
 }
 
+/* Extra footer bottom padding so fixed chat button never covers footer links */
+.site-footer {
+  padding-bottom: 5rem;
+}
+
 @media (max-width: 640px) {
   .stf-chat-root {
     right: var(--space-4, 1rem);
     bottom: var(--space-4, 1rem);
   }
 
-  .stf-chat-launcher {
-    height: 48px;
-    padding: 0 1rem;
-    font-size: 0.875rem;
-  }
-
   .back-to-top {
     right: var(--space-4, 1rem);
     bottom: calc(var(--space-4, 1rem) + 60px);
+  }
+
+  .site-footer {
+    padding-bottom: 5.5rem;
   }
 
   .stf-chat-panel {
@@ -479,6 +565,8 @@ body.stf-chat-open .back-to-top {
 @media (prefers-reduced-motion: reduce) {
   .stf-chat-panel,
   .stf-chat-launcher,
+  .stf-chat-launcher-label,
+  .stf-chat-launcher::before,
   .stf-chat-chip {
     transition: none;
   }

@@ -25,6 +25,7 @@
   ];
 
   var QUEUE_STORAGE_KEY = 'stf_chat_starter_queue_v1';
+  var SCROLL_COMPACT_THRESHOLD = 150;
   var conversationHistory = [];
   var isOpen = false;
   var isLoading = false;
@@ -394,6 +395,12 @@
     scrollToBottom();
   }
 
+  function updateLauncherCompactState() {
+    if (!launcherBtn) return;
+    var isScrolled = window.scrollY > SCROLL_COMPACT_THRESHOLD;
+    launcherBtn.classList.toggle('is-compact', isScrolled);
+  }
+
   function openChat() {
     if (isOpen) return;
     isOpen = true;
@@ -436,14 +443,15 @@
     launcherBtn = document.createElement('button');
     launcherBtn.type = 'button';
     launcherBtn.className = 'stf-chat-launcher';
-    launcherBtn.setAttribute('aria-label', 'Open financial education chat assistant');
+    launcherBtn.setAttribute('aria-label', 'Ask AI');
+    launcherBtn.setAttribute('data-tooltip', 'Ask AI');
     launcherBtn.setAttribute('aria-expanded', 'false');
     launcherBtn.setAttribute('aria-controls', 'stf-chat-panel');
     launcherBtn.innerHTML =
       '<svg class="stf-chat-launcher-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
       '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>' +
       '</svg>' +
-      '<span>Ask AI</span>';
+      '<span class="stf-chat-launcher-label">Ask AI</span>';
 
     // Chat Panel
     panelEl = document.createElement('section');
@@ -537,6 +545,10 @@
 
     resetBtn = document.getElementById('stf-chat-reset');
     closeBtn = document.getElementById('stf-chat-close');
+
+    // Scroll listener for compact circular icon state (> 150px)
+    window.addEventListener('scroll', updateLauncherCompactState, { passive: true });
+    updateLauncherCompactState();
 
     // Event Listeners
     launcherBtn.addEventListener('click', function () {
