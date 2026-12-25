@@ -271,7 +271,20 @@
     gap: var(--space-4, 1rem);
   }
 
+  .credit-card-feature {
+    padding: var(--space-4);
+  }
+
+  .credit-card-art {
+    margin: 0 auto;
+  }
+
   .credit-card-art img {
     max-width: 240px;
+  }
+
+  .blog-figure,
+  .blog-figure--chart {
+    padding: var(--space-3);
   }
 }

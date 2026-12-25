@@ -628,6 +628,7 @@
 .table-wrapper {
   width: 100%;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
   background-color: var(--color-white);
   border: 1px solid var(--color-border-subtle);
   border-radius: var(--radius-md);
@@ -773,4 +774,65 @@ tbody tr:hover {
 .back-to-top:hover {
   background-color: var(--color-navy-hover);
   color: var(--color-gold);
+}
+
+@media (max-width: 820px) {
+  .founder-photo-wrap {
+    margin: 0 auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .card,
+  .experience-card,
+  .step-card,
+  .blog-card-body {
+    padding: var(--space-5);
+  }
+
+  .topic-card,
+  .testimonial-card {
+    padding: var(--space-6) var(--space-5);
+  }
+
+  .key-takeaways,
+  .callout {
+    padding: var(--space-5);
+  }
+
+  .philosophy-box {
+    padding: var(--space-5);
+  }
+
+  .philosophy-box p {
+    font-size: 1.125rem;
+  }
+
+  .cta-banner {
+    padding: var(--space-8) var(--space-5) !important;
+  }
+
+  .cta-banner-actions {
+    gap: var(--space-3);
+  }
+
+  th,
+  td {
+    padding: 0.75rem 0.875rem;
+    font-size: 0.9375rem;
+  }
+
+  .accordion-item summary {
+    padding: var(--space-4) var(--space-5);
+  }
+
+  .accordion-body {
+    padding: var(--space-5);
+  }
+
+  .back-to-top {
+    right: var(--space-4);
+    bottom: var(--space-4);
+  }
 }
