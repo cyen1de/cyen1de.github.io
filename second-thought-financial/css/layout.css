@@ -52,6 +52,17 @@
   color: var(--color-charcoal);
 }
 
+/* Mission & Vision two-line statement */
+.mission-slogan {
+  font-size: clamp(1.375rem, 6.4vw, 2.25rem);
+  line-height: 1.24;
+  text-wrap: normal;
+}
+
+.mission-slogan-line {
+  display: block;
+}
+
 /* Responsive Grids */
 .grid-2 {
   display: grid;
