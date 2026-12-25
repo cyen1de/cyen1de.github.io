@@ -37,8 +37,18 @@
 
     <section class="section" aria-label="Blog Articles">
       <div class="container">
-        <div class="grid-2">
-          <article class="blog-card">
+        <div class="blog-filter-bar" role="region" aria-label="Filter blog articles by topic">
+          <div class="blog-filter-control">
+            <label class="blog-filter-label" for="blog-topic-filter">Filter by Topic</label>
+            <select id="blog-topic-filter" class="blog-filter-select">
+              <option value="all">All Topics</option>
+            </select>
+          </div>
+          <p id="blog-filter-count" class="blog-filter-count" aria-live="polite"></p>
+        </div>
+
+        <div class="grid-2" id="blog-grid">
+          <article class="blog-card" data-category="Banking">
             <div class="blog-card-body">
               <span class="category-pill">Banking</span>
               <h2 class="blog-card-title">
@@ -54,7 +64,7 @@
               <img class="blog-card-thumb" src="../assets/images/thumbnails/thumb-youth-banking.svg" alt="Illustration for Before You Open Your First Bank Account comparing Capital One and Fidelity Youth accounts" loading="lazy">
             </a>
           </article>
-          <article class="blog-card">
+          <article class="blog-card" data-category="Banking">
             <div class="blog-card-body">
               <span class="category-pill">Banking</span>
               <h2 class="blog-card-title">
@@ -70,7 +80,7 @@
               <img class="blog-card-thumb" src="../assets/images/thumbnails/thumb-hysa.svg" alt="Illustration for Finding the Right HYSA comparing high-yield savings accounts" loading="lazy">
             </a>
           </article>
-          <article class="blog-card">
+          <article class="blog-card" data-category="Credit">
             <div class="blog-card-body">
               <span class="category-pill">Credit</span>
               <h2 class="blog-card-title">
@@ -86,7 +96,7 @@
               <img class="blog-card-thumb" src="../assets/images/thumbnails/thumb-first-credit-card.svg" alt="Illustration for Thinking Through Your First Credit Card featuring student cash-back rewards" loading="lazy">
             </a>
           </article>
-          <article class="blog-card">
+          <article class="blog-card" data-category="Credit">
             <div class="blog-card-body">
               <span class="category-pill">Credit</span>
               <h2 class="blog-card-title">
@@ -102,7 +112,7 @@
               <img class="blog-card-thumb" src="../assets/images/thumbnails/thumb-credit-card-statement.svg" alt="Illustration for How to Read a Credit Card Statement showing statement sections" loading="lazy">
             </a>
           </article>
-          <article class="blog-card">
+          <article class="blog-card" data-category="Credit">
             <div class="blog-card-body">
               <span class="category-pill">Credit</span>
               <h2 class="blog-card-title">
@@ -118,7 +128,7 @@
               <img class="blog-card-thumb" src="../assets/images/thumbnails/thumb-second-credit-card.svg" alt="Illustration for When to Apply for a Second Credit Card comparing cash-back ecosystems" loading="lazy">
             </a>
           </article>
-          <article class="blog-card">
+          <article class="blog-card" data-category="Paychecks &amp; Taxes">
             <div class="blog-card-body">
               <span class="category-pill">Paychecks &amp; Taxes</span>
               <h2 class="blog-card-title">
@@ -134,7 +144,7 @@
               <img class="blog-card-thumb" src="../assets/images/thumbnails/thumb-teens-and-taxes.svg" alt="Illustration for Do Teens Have to File Taxes showing 2026 federal filing thresholds" loading="lazy">
             </a>
           </article>
-          <article class="blog-card">
+          <article class="blog-card" data-category="Investing &amp; Retirement">
             <div class="blog-card-body">
               <span class="category-pill">Investing &amp; Retirement</span>
               <h2 class="blog-card-title">
@@ -150,7 +160,7 @@
               <img class="blog-card-thumb" src="../assets/images/thumbnails/thumb-roth-ira.svg" alt="Illustration for Should Young Adults Open a Roth IRA showing long-term compounding" loading="lazy">
             </a>
           </article>
-          <article class="blog-card">
+          <article class="blog-card" data-category="Budgeting">
             <div class="blog-card-body">
               <span class="category-pill">Budgeting</span>
               <h2 class="blog-card-title">
@@ -191,5 +201,6 @@
 
   <script src="../js/components.js"></script>
   <script src="../js/navigation.js"></script>
+  <script src="../js/blog-filter.js"></script>
 </body>
 </html>
