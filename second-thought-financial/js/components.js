@@ -58,6 +58,13 @@
       });
   }
 
+  function setFavicon(root) {
+    var iconLink = document.querySelector('link[rel="icon"]');
+    if (iconLink) {
+      iconLink.href = root + 'assets/images/logos/logo-square-navy.svg';
+    }
+  }
+
   function loadChatWidget(root) {
     if (!document.querySelector('link[data-stf-chat-css]')) {
       var link = document.createElement('link');
@@ -77,6 +84,7 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     var root = getRootPrefix();
+    setFavicon(root);
     loadChatWidget(root);
 
     Promise.all([
