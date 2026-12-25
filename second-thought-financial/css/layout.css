@@ -326,10 +326,31 @@
 @media (max-width: 860px) {
   .hero-banner--hybrid {
     background-image:
-      linear-gradient(90deg, rgba(27, 48, 77, 0.88) 0%, rgba(27, 48, 77, 0.55) 65%, rgba(27, 48, 77, 0.25) 100%),
+      linear-gradient(155deg, rgba(27, 48, 77, 0.92) 0%, rgba(27, 48, 77, 0.84) 55%, rgba(27, 48, 77, 0.62) 100%),
       url('../assets/images/logos/banner-thought-bubble-hybrid.svg');
-    background-position: right center;
+    background-position: right bottom;
     background-size: cover;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-banner {
+    padding: var(--space-10) 0;
+  }
+
+  .hero-statement {
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    text-wrap: pretty;
+  }
+
+  .hero-break {
+    display: none;
+  }
+
+  .hero-actions {
+    gap: var(--space-3);
+    margin-top: var(--space-5);
   }
 }
 
