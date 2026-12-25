@@ -642,6 +642,31 @@ table {
   text-align: left;
 }
 
+table:has(th:nth-child(2)):not(:has(th:nth-child(3))) {
+  min-width: 520px;
+}
+
+table:has(th:nth-child(2)):not(:has(th:nth-child(3))) th:first-child,
+table:has(th:nth-child(2)):not(:has(th:nth-child(3))) td:first-child {
+  min-width: 175px;
+}
+
+table:has(th:nth-child(3)) {
+  min-width: 580px;
+}
+
+table:has(th:nth-child(4)) {
+  min-width: 720px;
+}
+
+table:has(th:nth-child(5)) {
+  min-width: 840px;
+}
+
+table:has(th:nth-child(6)) {
+  min-width: 900px;
+}
+
 thead {
   background-color: var(--color-cream);
   border-bottom: 2px solid var(--color-border);
@@ -655,6 +680,9 @@ th {
   letter-spacing: 0.01em;
   color: var(--color-navy);
   padding: var(--space-4) var(--space-5);
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
 }
 
 td {
@@ -663,6 +691,19 @@ td {
   padding: var(--space-4) var(--space-5);
   border-bottom: 1px solid var(--color-border-subtle);
   vertical-align: top;
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: none;
+}
+
+table a {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+th.nowrap,
+td.nowrap {
+  white-space: nowrap;
 }
 
 tbody tr:last-child td {
