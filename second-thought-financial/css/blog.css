@@ -145,7 +145,7 @@
 
 .credit-card-header {
   display: grid;
-  grid-template-columns: 200px 1fr;
+  grid-template-columns: 200px minmax(0, 1fr);
   gap: var(--space-5, 1.25rem);
   align-items: center;
   padding-bottom: var(--space-4, 1rem);
@@ -263,11 +263,11 @@
   }
 
   .blog-figure-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .credit-card-header {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-4, 1rem);
   }
 

@@ -85,7 +85,7 @@
 @media (max-width: 680px) {
   .grid-2,
   .grid-3 {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .section {
@@ -442,6 +442,10 @@
   align-items: start;
 }
 
+.article-grid > * {
+  min-width: 0;
+}
+
 .article-toc {
   position: sticky;
   top: calc(var(--header-height) + var(--space-6));
@@ -487,7 +491,7 @@
 
 @media (max-width: 960px) {
   .article-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-8);
   }
 
@@ -513,7 +517,7 @@
 
 @media (max-width: 820px) {
   .about-bio-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-6);
   }
 }
@@ -629,7 +633,7 @@
 
 @media (max-width: 820px) {
   .footer-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-8);
   }
 }

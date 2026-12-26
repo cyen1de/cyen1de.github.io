@@ -588,7 +588,7 @@
 
 @media (max-width: 560px) {
   .step-card {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--space-3);
   }
 }
@@ -627,6 +627,7 @@
 
 .table-wrapper {
   width: 100%;
+  max-width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   background-color: var(--color-white);
@@ -720,11 +721,13 @@ tbody tr:hover {
 
 .accordion-group {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-4);
   margin: var(--space-6) 0;
 }
 
 .accordion-item {
+  min-width: 0;
   background-color: var(--color-white);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
