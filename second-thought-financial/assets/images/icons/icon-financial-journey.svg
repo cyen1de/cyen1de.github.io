@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Built Around Your Financial Journey">
+  <title>Built Around Your Financial Journey</title>
+  <g id="badge">
+    <rect x="2" y="2" width="146" height="146" rx="34" ry="34" fill="#F5F2EB" stroke="#CCCFD2" stroke-width="3.2"/>
+  </g>
+  <g id="icon">
+    <!-- Winding Milestone Path curving smoothly into the flag base -->
+    <path d="M 32 120 C 32 94 102 104 102 82 C 102 64 52 72 52 54 C 52 42 74 44 100 54" fill="none" stroke="#192C46" stroke-width="7.2" stroke-linecap="round"/>
+    <path d="M 32 120 C 32 94 102 104 102 82 C 102 64 52 72 52 54 C 52 42 74 44 100 54" fill="none" stroke="#F5F2EB" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- Milestone 1 (Start: bottom-left, Bronze) -->
+    <circle cx="32" cy="120" r="10" fill="#85601E" stroke="#192C46" stroke-width="4.8"/>
+
+    <!-- Milestone 2 (Mid-journey: middle-right, Gold) -->
+    <circle cx="102" cy="82" r="10" fill="#D6A34A" stroke="#192C46" stroke-width="4.8"/>
+
+    <!-- Milestone 3 (Destination: Flag rising cleanly from end of path) -->
+    <line x1="100" y1="22" x2="100" y2="54" stroke="#192C46" stroke-width="5.4" stroke-linecap="round"/>
+    <path d="M 100 22 L 128 32 L 100 42 Z" fill="#D6A34A" stroke="#192C46" stroke-width="4.6" stroke-linejoin="round"/>
+    <circle cx="100" cy="54" r="6.5" fill="#FFFFFF" stroke="#192C46" stroke-width="4.4"/>
+  </g>
+</svg>

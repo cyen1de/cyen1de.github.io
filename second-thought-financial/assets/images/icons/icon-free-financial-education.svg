@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Free Financial Education">
+  <title>Free Financial Education</title>
+  <g id="badge">
+    <rect x="2" y="2" width="146" height="146" rx="34" ry="34" fill="#F5F2EB" stroke="#CCCFD2" stroke-width="3.2"/>
+  </g>
+  <g id="icon">
+    <!-- Unlocked Gold Padlock floating above open book (No Paywalls) -->
+    <!-- Open shackle swung to the right -->
+    <path d="M 65 55 L 65 40 A 11 11 0 0 1 87 38" fill="none" stroke="#192C46" stroke-width="5.2" stroke-linecap="round"/>
+    <!-- Gold lock body -->
+    <rect x="58" y="52" width="34" height="25" rx="5.5" fill="#D6A34A" stroke="#192C46" stroke-width="4.8"/>
+    <circle cx="75" cy="64.5" r="3.4" fill="#192C46"/>
+
+    <!-- Open Book below (Accessible Financial Education) -->
+    <!-- Bronze outer cover / spine base -->
+    <path d="M 24 88 L 24 118 C 44 113 62 115 75 123 C 88 115 106 113 126 118 L 126 88 Z" fill="#85601E" stroke="#192C46" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Left white page -->
+    <path d="M 28 84 C 46 80 63 83 75 91 L 75 119 C 63 111 46 108 28 112 Z" fill="#FFFFFF" stroke="#192C46" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Right white page -->
+    <path d="M 122 84 C 104 80 87 83 75 91 L 75 119 C 87 111 104 108 122 112 Z" fill="#FFFFFF" stroke="#192C46" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Subtle page lines -->
+    <line x1="39" y1="94" x2="64" y2="96" stroke="#5E6A7A" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="39" y1="103" x2="62" y2="105" stroke="#5E6A7A" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="86" y1="96" x2="111" y2="94" stroke="#5E6A7A" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="88" y1="105" x2="111" y2="103" stroke="#5E6A7A" stroke-width="3.6" stroke-linecap="round"/>
+  </g>
+</svg>
