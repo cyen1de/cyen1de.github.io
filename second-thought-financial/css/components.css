@@ -583,6 +583,9 @@
 }
 
 .step-title {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
   margin: 0 0 var(--space-2);
 }
 
@@ -590,6 +593,10 @@
   .step-card {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-3);
+  }
+
+  .step-title {
+    min-height: 0;
   }
 }
 
