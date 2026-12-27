@@ -3,7 +3,7 @@
   <g id="badge">
     <rect x="2" y="2" width="146" height="146" rx="34" ry="34" fill="#F5F2EB" stroke="#CCCFD2" stroke-width="3.2"/>
   </g>
-  <g id="icon" transform="translate(75 75) scale(0.997) translate(-75 -71.55)">
+  <g id="icon">
     <!-- Subtle fresh-perspective 4-point gold spark above the two peers -->
     <path d="M 75 24 L 78.2 32.8 L 87 36 L 78.2 39.2 L 75 48 L 71.8 39.2 L 63 36 L 71.8 32.8 Z" fill="#D6A34A" stroke="#192C46" stroke-width="3.2" stroke-linejoin="round"/>
 
