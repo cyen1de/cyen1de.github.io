@@ -1,0 +1,16 @@
+{
+  "name": "Second Thought Financial",
+  "short_name": "Second Thought",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1B304D",
+  "theme_color": "#1B304D",
+  "icons": [
+    {
+      "src": "/assets/images/logos/logo-square-navy.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
