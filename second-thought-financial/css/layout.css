@@ -41,6 +41,10 @@
   margin-bottom: var(--space-10);
 }
 
+.section-header--wide {
+  max-width: none;
+}
+
 .section-header.centered {
   margin-left: auto;
   margin-right: auto;
