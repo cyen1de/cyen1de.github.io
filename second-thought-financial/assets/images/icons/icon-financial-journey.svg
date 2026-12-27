@@ -3,7 +3,7 @@
   <g id="badge">
     <rect x="2" y="2" width="146" height="146" rx="34" ry="34" fill="#F5F2EB" stroke="#CCCFD2" stroke-width="3.2"/>
   </g>
-  <g id="icon">
+  <g id="icon" transform="translate(75 75) scale(0.94) translate(-75 -75)">
     <!-- Winding Milestone Path curving smoothly into the flag base -->
     <path d="M 32 120 C 32 94 102 104 102 82 C 102 64 52 72 52 54 C 52 42 74 44 100 54" fill="none" stroke="#192C46" stroke-width="7.2" stroke-linecap="round"/>
     <path d="M 32 120 C 32 94 102 104 102 82 C 102 64 52 72 52 54 C 52 42 74 44 100 54" fill="none" stroke="#F5F2EB" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round" opacity="0.7"/>
