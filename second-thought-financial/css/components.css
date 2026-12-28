@@ -628,6 +628,42 @@
   gap: var(--space-4);
 }
 
+.cta-banner--compact {
+  padding: var(--space-10) var(--space-8);
+}
+
+.cta-banner--compact .eyebrow {
+  margin-bottom: var(--space-4);
+}
+
+.cta-banner h2.cta-heading-action {
+  margin: 0;
+}
+
+.cta-heading-btn {
+  font-family: var(--font-heading);
+  font-size: clamp(1.375rem, 3vw, var(--text-h2));
+  font-weight: 600;
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+  padding: var(--space-4) var(--space-8);
+  border-radius: var(--radius-md);
+  box-shadow: 0 6px 18px rgba(17, 31, 51, 0.28);
+  text-wrap: balance;
+  transition: background-color var(--transition-fast), color var(--transition-fast),
+    border-color var(--transition-fast), transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.cta-heading-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(17, 31, 51, 0.36);
+}
+
+.cta-heading-btn:active {
+  transform: translateY(0);
+}
+
 /* ==========================================================================
    Tables (Sentence-Case Headers, Responsive Scroll Wrapper)
    ========================================================================== */
@@ -866,6 +902,11 @@ tbody tr:hover {
 
   .cta-banner-actions {
     gap: var(--space-3);
+  }
+
+  .cta-heading-btn {
+    padding: var(--space-4) var(--space-5);
+    width: 100%;
   }
 
   th,
