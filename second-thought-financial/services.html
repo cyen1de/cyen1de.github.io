@@ -14,8 +14,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/base.css?v=3">
-  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/base.css?v=7">
+  <link rel="stylesheet" href="css/layout.css?v=2">
   <link rel="stylesheet" href="css/components.css?v=3">
 </head>
 <body data-root="" data-nav="services">
@@ -36,31 +36,31 @@
       </div>
     </section>
 
-    <!-- Core Offerings -->
-    <section class="section" aria-labelledby="offerings-heading">
+    <!-- Core Offerings & The Journey -->
+    <section class="section services-overview" aria-labelledby="offerings-heading">
       <div class="container">
         <h2 id="offerings-heading" class="sr-only">Ways to Get Involved</h2>
 
-        <div class="grid-2">
+        <div class="grid-2 offerings-grid">
           <!-- Educational Content -->
-          <article class="card">
+          <article class="card offering-card">
             <h3>Educational Content</h3>
             <p>
               Start with the resource guides to understand the fundamentals of personal finance, including key concepts and terms. Then explore the blog for practical applications, product comparisons, and insights to help guide your financial decisions.
             </p>
-            <div style="display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-5);">
+            <div class="offering-card-actions">
               <a class="btn btn-secondary btn-sm" href="resources/index.html">Browse Resource Guides</a>
               <a class="btn btn-secondary btn-sm" href="blog/index.html">Explore the Blog</a>
             </div>
           </article>
 
           <!-- One-on-One Financial Coaching -->
-          <article class="card">
+          <article class="card offering-card">
             <h3>One-on-One Financial Coaching</h3>
             <p>
               Get guidance on your financial questions and goals in a one-on-one setting. Sessions help you identify the best path for your circumstances, so you leave with confidence in your decisions.
             </p>
-            <div style="margin-top: var(--space-5);">
+            <div class="offering-card-actions">
               <a
                 class="btn btn-primary"
                 href="https://forms.gle/tVCo5W4VrXtJTjWh9"
@@ -72,62 +72,53 @@
             </div>
           </article>
         </div>
-      </div>
-    </section>
 
-    <!-- How It Works (4 Steps) -->
-    <section class="section section-alt" id="how-it-works" style="scroll-margin-top: var(--header-height);" aria-labelledby="how-it-works-heading">
-      <div class="container-narrow">
-        <div class="section-header">
-          <h2 id="how-it-works-heading">How It Works</h2>
-        </div>
+        <!-- The Journey (4-Step Horizontal Timeline) -->
+        <div class="services-journey" id="how-it-works" aria-labelledby="how-it-works-heading">
+          <div class="journey-connector" aria-hidden="true"></div>
+          <div class="section-header section-header--wide centered">
+            <h2 id="how-it-works-heading">The Journey</h2>
+          </div>
 
-        <ol class="steps-list">
-          <li class="step-card">
-            <div class="step-number" aria-hidden="true">1</div>
-            <div>
-              <h3 class="step-title">Learn at Your Own Pace</h3>
-              <p>
+          <ol class="journey-timeline">
+            <li class="journey-step">
+              <div class="journey-badge" aria-hidden="true">1</div>
+              <h3 class="journey-step-title">Learn at Your Own Pace</h3>
+              <p class="journey-step-desc">
                 Start by exploring the resource guides and blog posts to learn the fundamentals of personal finance.
               </p>
-            </div>
-          </li>
+            </li>
 
-          <li class="step-card">
-            <div class="step-number" aria-hidden="true">2</div>
-            <div>
-              <h3 class="step-title">Identify Your Goals</h3>
-              <p>
+            <li class="journey-step">
+              <div class="journey-badge" aria-hidden="true">2</div>
+              <h3 class="journey-step-title">Identify Your Goals</h3>
+              <p class="journey-step-desc">
                 Think about what you want to accomplish with what you have learned. Are you comparing credit cards, deciding between savings accounts, exploring student loan repayment options, or trying to build better financial habits? Identify the questions you still have and the decisions you hope to make.
               </p>
-            </div>
-          </li>
+            </li>
 
-          <li class="step-card">
-            <div class="step-number" aria-hidden="true">3</div>
-            <div>
-              <h3 class="step-title">Connect for Clarity</h3>
-              <p>
+            <li class="journey-step">
+              <div class="journey-badge" aria-hidden="true">3</div>
+              <h3 class="journey-step-title">Connect for Clarity</h3>
+              <p class="journey-step-desc">
                 Complete the <a href="https://forms.gle/tVCo5W4VrXtJTjWh9" target="_blank" rel="noopener noreferrer">coaching request form</a> to share your financial goals, circumstances, and questions you would like to discuss. Before submitting, please review and agree to the terms and conditions. Once submitted, you will receive a Google Meet scheduling link to book your session.
               </p>
-            </div>
-          </li>
+            </li>
 
-          <li class="step-card">
-            <div class="step-number" aria-hidden="true">4</div>
-            <div>
-              <h3 class="step-title">Create a Next-Step Plan</h3>
-              <p>
+            <li class="journey-step">
+              <div class="journey-badge" aria-hidden="true">4</div>
+              <h3 class="journey-step-title">Create a Next-Step Plan</h3>
+              <p class="journey-step-desc">
                 Walk away with a better understanding of your options and practical next steps to help you move forward with your financial goals.
               </p>
-            </div>
-          </li>
-        </ol>
+            </li>
+          </ol>
+        </div>
       </div>
     </section>
 
     <!-- Guest Speaking & Community Engagement -->
-    <section class="section" aria-labelledby="speaking-heading">
+    <section class="section section-alt" aria-labelledby="speaking-heading">
       <div class="container">
         <div class="card">
           <h2 id="speaking-heading">Guest Speaking</h2>
@@ -139,7 +130,7 @@
     </section>
 
     <!-- Topics Covered Table -->
-    <section class="section section-alt" aria-labelledby="topics-covered-heading">
+    <section class="section" aria-labelledby="topics-covered-heading">
       <div class="container">
         <div class="section-header">
           <h2 id="topics-covered-heading">Topics Covered</h2>
@@ -197,7 +188,7 @@
     </section>
 
     <!-- Final CTA Banner -->
-    <section class="section" aria-labelledby="services-cta-heading">
+    <section class="section section-alt" aria-labelledby="services-cta-heading">
       <div class="container">
         <div class="cta-banner surface-navy">
           <h2 id="services-cta-heading">Let's Connect About Financial Education</h2>
