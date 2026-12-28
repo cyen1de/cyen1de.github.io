@@ -543,3 +543,23 @@ a:hover {
     padding: var(--space-5);
   }
 }
+
+/* Compact Page Hero (Resources & Blog Index) */
+.hero-banner--compact {
+  padding: var(--space-8) 0 var(--space-8);
+}
+
+.hero-banner--compact .breadcrumbs {
+  margin-bottom: var(--space-3);
+}
+
+.hero-banner--compact .lead {
+  margin-top: var(--space-2);
+  max-width: none;
+}
+
+@media (max-width: 640px) {
+  .hero-banner--compact {
+    padding: var(--space-6) 0 var(--space-8);
+  }
+}
