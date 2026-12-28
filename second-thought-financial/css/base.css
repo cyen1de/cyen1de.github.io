@@ -336,15 +336,47 @@ a:hover {
   }
 }
 
-/* Connected Founder Experience Subsection (About Page) */
+/* Connected Founder Bio & Community Involvement (About Page) */
+.founder-section .about-bio-grid {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  column-gap: var(--space-10);
+  row-gap: 0;
+  align-items: start;
+}
+
+.founder-section .founder-photo-wrap {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  align-self: center;
+  max-width: 290px;
+  width: 100%;
+}
+
+.founder-section .founder-heading {
+  grid-column: 2;
+  grid-row: 1;
+  margin-bottom: var(--space-4);
+}
+
+.founder-section .founder-bio-text {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.founder-section .founder-bio-text p {
+  max-width: none;
+}
+
 .founder-experience {
-  margin-top: var(--space-8);
+  margin-top: var(--space-10);
 }
 
 .founder-connector {
   width: 2px;
   height: 48px;
-  margin: 0 auto var(--space-5);
+  margin: 0 auto var(--space-6);
   background-color: rgba(214, 163, 74, 0.7);
   border-radius: 999px;
 }
@@ -357,17 +389,75 @@ a:hover {
   margin-bottom: 0;
 }
 
+.founder-experience .experience-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.founder-experience .experience-header {
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.founder-experience .experience-title {
+  font-size: 1.125rem;
+  line-height: 1.35;
+}
+
+.founder-experience .experience-date {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.founder-experience .experience-card ul {
+  margin-bottom: 0;
+}
+
+@media (max-width: 820px) {
+  .founder-section .about-bio-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    column-gap: 0;
+    row-gap: var(--space-5);
+  }
+
+  .founder-section .founder-heading {
+    grid-column: 1;
+    grid-row: 1;
+    margin-bottom: 0;
+    text-align: center;
+  }
+
+  .founder-section .founder-photo-wrap {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: auto;
+    margin: 0 auto;
+  }
+
+  .founder-section .founder-bio-text {
+    grid-column: 1;
+    grid-row: 3;
+  }
+}
+
 @media (max-width: 640px) {
   .founder-experience {
-    margin-top: var(--space-6);
+    margin-top: var(--space-8);
   }
 
   .founder-connector {
     height: 36px;
-    margin-bottom: var(--space-4);
+    margin-bottom: var(--space-5);
   }
 
   .founder-experience .section-header {
     margin-bottom: var(--space-6);
+  }
+
+  .founder-experience .experience-header {
+    flex-wrap: wrap;
   }
 }
