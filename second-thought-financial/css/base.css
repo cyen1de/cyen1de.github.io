@@ -462,15 +462,15 @@ a:hover {
   }
 }
 
-/* Services Transition Ribbon & Gold-Accented 4-Step Cards */
+/* Services Transition Ribbon & 4-Step Cards */
 .services-steps-section {
   scroll-margin-top: var(--header-height);
 }
 
 .journey-ribbon {
-  background-color: #EFE5CE;
-  border-top: 1px solid rgba(133, 96, 30, 0.16);
-  border-bottom: 1px solid rgba(133, 96, 30, 0.16);
+  background-color: var(--color-navy);
+  border-top: 1px solid var(--color-border-navy);
+  border-bottom: 1px solid var(--color-border-navy);
   padding: var(--space-4) 0;
   text-align: center;
 }
@@ -481,7 +481,7 @@ a:hover {
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--color-bronze);
+  color: var(--color-cream);
   margin: 0;
 }
 
@@ -504,8 +504,9 @@ a:hover {
 .services-steps-list .step-number {
   width: 44px;
   height: 44px;
-  background-color: #F4EAD3;
-  color: var(--color-bronze);
+  background-color: rgba(25, 44, 70, 0.08);
+  border: 1.5px solid var(--color-navy);
+  color: var(--color-navy);
   font-size: 1.0625rem;
   font-weight: 700;
 }
