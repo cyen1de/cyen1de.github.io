@@ -468,25 +468,28 @@ a:hover {
 }
 
 .journey-ribbon {
-  background-color: var(--color-navy);
-  border-top: 1px solid var(--color-border-navy);
-  border-bottom: 1px solid var(--color-border-navy);
-  padding: var(--space-4) 0;
+  padding: var(--space-10) 0 0;
   text-align: center;
 }
 
 .journey-ribbon-heading {
+  display: inline-block;
+  max-width: 100%;
+  background-color: var(--color-navy);
+  color: var(--color-white);
   font-family: var(--font-body);
   font-size: 0.9375rem;
   font-weight: 700;
   letter-spacing: 0.06em;
+  line-height: 1.35;
   text-transform: uppercase;
-  color: var(--color-cream);
+  padding: 0.75rem 2.75rem;
   margin: 0;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 14px) 50%, 100% 100%, 0 100%, 14px 50%);
 }
 
 .services-steps-body {
-  padding: var(--space-12) 0 var(--space-16);
+  padding: var(--space-8) 0 var(--space-16);
 }
 
 .services-steps-list {
@@ -504,9 +507,9 @@ a:hover {
 .services-steps-list .step-number {
   width: 44px;
   height: 44px;
-  background-color: rgba(25, 44, 70, 0.08);
-  border: 1.5px solid var(--color-navy);
-  color: var(--color-navy);
+  background-color: var(--color-navy);
+  border: none;
+  color: var(--color-white);
   font-size: 1.0625rem;
   font-weight: 700;
 }
@@ -520,16 +523,18 @@ a:hover {
 
 @media (max-width: 640px) {
   .journey-ribbon {
-    padding: var(--space-3) 0;
+    padding: var(--space-8) 0 0;
   }
 
   .journey-ribbon-heading {
     font-size: 0.8125rem;
     letter-spacing: 0.05em;
+    padding: 0.65rem 1.85rem;
+    clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 50%, 100% 100%, 0 100%, 10px 50%);
   }
 
   .services-steps-body {
-    padding: var(--space-10) 0 var(--space-12);
+    padding: var(--space-6) 0 var(--space-12);
   }
 
   .services-steps-list .step-card {
