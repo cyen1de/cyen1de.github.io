@@ -335,3 +335,39 @@ a:hover {
     height: 64px;
   }
 }
+
+/* Connected Founder Experience Subsection (About Page) */
+.founder-experience {
+  margin-top: var(--space-8);
+}
+
+.founder-connector {
+  width: 2px;
+  height: 48px;
+  margin: 0 auto var(--space-5);
+  background-color: rgba(214, 163, 74, 0.7);
+  border-radius: 999px;
+}
+
+.founder-experience .section-header {
+  margin-bottom: var(--space-8);
+}
+
+.founder-experience .section-header h2 {
+  margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .founder-experience {
+    margin-top: var(--space-6);
+  }
+
+  .founder-connector {
+    height: 36px;
+    margin-bottom: var(--space-4);
+  }
+
+  .founder-experience .section-header {
+    margin-bottom: var(--space-6);
+  }
+}
