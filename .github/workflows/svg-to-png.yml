@@ -1,0 +1,45 @@
+name: Convert Blog Thumbnails to PNG
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "second-thought-financial/assets/images/thumbnails/*.svg"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  convert-svg-to-png:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install conversion tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin imagemagick
+
+      - name: Convert SVG thumbnails to 1200x630 PNG
+        run: |
+          for svg in second-thought-financial/assets/images/thumbnails/*.svg
+          do
+            [ -e "$svg" ] || continue
+            png="${svg%.svg}.png"
+            tmp="/tmp/thumb.png"
+            rsvg-convert -w 1200 -h 630 --keep-aspect-ratio "$svg" -o "$tmp"
+            convert "$tmp" -background "#192C46" -gravity center -extent 1200x630 "$png"
+          done
+
+      - name: Commit generated PNG files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898274+github-actions[bot]@users.noreply.github.com"
+          git add second-thought-financial/assets/images/thumbnails/*.png
+          if ! git diff --cached --quiet
+          then
+            git commit -m "Generate 1200x630 PNG blog thumbnails from SVGs"
+            git push
+          fi
