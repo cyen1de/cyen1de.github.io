@@ -1,10 +1,11 @@
-name: Convert Blog Thumbnails to PNG
+name: Convert SVGs to Social Preview PNGs
 
 on:
   push:
     branches: ["main"]
     paths:
       - "second-thought-financial/assets/images/thumbnails/*.svg"
+      - "second-thought-financial/assets/images/icons/*.svg"
   workflow_dispatch:
 
 permissions:
@@ -22,7 +23,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y librsvg2-bin imagemagick
 
-      - name: Convert SVG thumbnails to 1200x630 PNG
+      - name: Convert Blog SVG thumbnails to 1200x630 PNG
         run: |
           for svg in second-thought-financial/assets/images/thumbnails/*.svg
           do
@@ -33,13 +34,25 @@ jobs:
             convert "$tmp" -background "#192C46" -gravity center -extent 1200x630 "$png"
           done
 
+      - name: Convert Resource SVG icons to 1200x630 PNG
+        run: |
+          for name in banking budgeting credit digital-safety investing-retirement life-after-graduation managing-debt student-loans taxes-paycheck
+          do
+            svg="second-thought-financial/assets/images/icons/icon-${name}.svg"
+            [ -e "$svg" ] || continue
+            png="second-thought-financial/assets/images/icons/icon-${name}.png"
+            tmp="/tmp/icon.png"
+            rsvg-convert -w 360 -h 360 --keep-aspect-ratio "$svg" -o "$tmp"
+            convert "$tmp" -background "#F5F2EB" -gravity center -extent 1200x630 "$png"
+          done
+
       - name: Commit generated PNG files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898274+github-actions[bot]@users.noreply.github.com"
-          git add second-thought-financial/assets/images/thumbnails/*.png
+          git add second-thought-financial/assets/images/thumbnails/*.png second-thought-financial/assets/images/icons/*.png
           if ! git diff --cached --quiet
           then
-            git commit -m "Generate 1200x630 PNG blog thumbnails from SVGs"
+            git commit -m "Generate 1200x630 PNG social preview images from SVGs"
             git push
           fi
