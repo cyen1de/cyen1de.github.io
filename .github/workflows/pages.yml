@@ -30,6 +30,10 @@ jobs:
           if [ -f CNAME ]; then
             cp CNAME second-thought-financial/CNAME
           fi
+      - name: Sync CSS cache-busting versions
+        run: |
+          VERSION="${GITHUB_SHA::7}"
+          find second-thought-financial -name "*.html" -type f -exec sed -i -E "s|href=\"([^\"]*css/[a-z0-9-]+\.css)(\?v=[^\"]*)?\"|href=\"\1?v=${VERSION}\"|g" {} +
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
