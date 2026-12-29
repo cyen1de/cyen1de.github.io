@@ -370,12 +370,12 @@ a:hover {
 }
 
 .founder-experience {
-  margin-top: var(--space-10);
+  margin-top: var(--space-6);
 }
 
 .founder-connector {
   width: 2px;
-  height: 48px;
+  height: 40px;
   margin: 0 auto var(--space-6);
   background-color: rgba(214, 163, 74, 0.7);
   border-radius: 999px;
@@ -445,11 +445,11 @@ a:hover {
 
 @media (max-width: 640px) {
   .founder-experience {
-    margin-top: var(--space-8);
+    margin-top: var(--space-5);
   }
 
   .founder-connector {
-    height: 36px;
+    height: 32px;
     margin-bottom: var(--space-5);
   }
 
