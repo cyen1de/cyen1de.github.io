@@ -7,7 +7,19 @@
   "theme_color": "#1B304D",
   "icons": [
     {
-      "src": "/assets/images/logos/logo-square-navy.svg",
+      "src": "/assets/images/favicons/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/images/favicons/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/images/favicons/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
