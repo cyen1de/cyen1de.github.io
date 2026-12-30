@@ -275,6 +275,12 @@
   font-weight: 500;
 }
 
+.blog-card-read-time {
+  color: var(--color-slate);
+  font-weight: 500;
+  text-decoration: none;
+}
+
 .blog-card-cta {
   color: var(--color-bronze);
   font-weight: 600;
