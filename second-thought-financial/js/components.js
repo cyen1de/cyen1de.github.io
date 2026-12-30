@@ -93,6 +93,13 @@
     var target = document.getElementById(targetId);
     if (!target) return Promise.resolve();
 
+    if (target.children.length > 0) {
+      if (typeof onLoaded === 'function') {
+        onLoaded(target);
+      }
+      return Promise.resolve();
+    }
+
     return fetch(root + partialPath)
       .then(function (response) {
         if (!response.ok) {
