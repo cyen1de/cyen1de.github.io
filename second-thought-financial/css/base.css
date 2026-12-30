@@ -245,6 +245,11 @@ a:hover {
   color: var(--color-gold);
 }
 
+.hero-banner[aria-labelledby="hero-heading"] .eyebrow {
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
 .num,
 .financial-figure {
   font-variant-numeric: tabular-nums;
