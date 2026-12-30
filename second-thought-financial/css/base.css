@@ -574,22 +574,3 @@ a:hover {
     padding: var(--space-6) 0 var(--space-8);
   }
 }
-
-/* Balance top and bottom spacing on homepage Explore Resources section */
-section[aria-labelledby="topics-heading"] {
-  padding-top: var(--space-12);
-}
-
-section[aria-labelledby="topics-heading"] .section-header {
-  margin-bottom: var(--space-8);
-}
-
-section[aria-labelledby="topics-heading"] .section-header h2 {
-  margin-bottom: 0;
-}
-
-@media (max-width: 680px) {
-  section[aria-labelledby="topics-heading"] {
-    padding-top: var(--space-10);
-  }
-}
