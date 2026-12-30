@@ -30,6 +30,9 @@ jobs:
           if [ -f CNAME ]; then
             cp CNAME second-thought-financial/CNAME
           fi
+      - name: Inject header and footer partials
+        run: |
+          python3 scripts/inject-partials.py
       - name: Sync CSS cache-busting versions
         run: |
           VERSION="${GITHUB_SHA::7}"
