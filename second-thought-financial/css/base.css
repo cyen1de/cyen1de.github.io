@@ -46,6 +46,12 @@ main {
   flex: 1 0 auto;
 }
 
+/* Reserve header space before partials load to prevent layout shift */
+#site-header {
+  min-height: var(--header-height);
+  background-color: var(--color-navy);
+}
+
 img {
   max-width: 100%;
   height: auto;
