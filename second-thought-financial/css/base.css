@@ -479,7 +479,71 @@ a:hover {
   }
 }
 
-/* Services Transition Ribbon & 4-Step Cards */
+/* Services Offering Groups, Transition Ribbon & 4-Step Cards */
+.services-offerings-section {
+  padding-bottom: 0;
+}
+
+.services-offerings-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-items: stretch;
+  gap: var(--space-6);
+  margin-bottom: 3.25rem;
+}
+
+.service-group {
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+}
+
+.service-group--students {
+  background-color: var(--color-cream-alt);
+}
+
+.service-group--speaking {
+  background-color: var(--color-navy);
+}
+
+.service-group-label {
+  margin: 0 0 var(--space-5);
+  text-align: center;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.service-group--speaking .service-group-label {
+  color: var(--color-gold);
+}
+
+.service-group-cards {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.services-connector {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  left: calc(33.333333% - var(--space-2));
+  width: 2px;
+  height: 2.25rem;
+  background-color: var(--color-gold);
+  transform: translateX(-50%);
+}
+
+.services-connector::after {
+  position: absolute;
+  bottom: -1px;
+  left: 50%;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-right: 2px solid var(--color-gold);
+  border-bottom: 2px solid var(--color-gold);
+  content: "";
+  transform: translateX(-50%) rotate(45deg);
+}
+
 .services-steps-section {
   scroll-margin-top: var(--header-height);
 }
@@ -558,6 +622,21 @@ a:hover {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-3);
     padding: var(--space-5);
+  }
+}
+
+@media (max-width: 680px) {
+  .services-offerings-grid {
+    grid-template-columns: minmax(0, 1fr);
+    margin-bottom: 0;
+  }
+
+  .service-group {
+    padding: var(--space-5);
+  }
+
+  .services-connector {
+    display: none;
   }
 }
 
