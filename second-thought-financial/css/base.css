@@ -481,7 +481,7 @@ a:hover {
 
 /* Services Offering Groups & Horizontal 4-Step Cards */
 .services-offerings-section {
-  padding-bottom: var(--space-12);
+  padding-bottom: 4.5rem;
 }
 
 .services-offerings-grid {
@@ -494,12 +494,36 @@ a:hover {
 }
 
 .service-group {
+  position: relative;
   display: flex;
   flex-direction: column;
   padding: var(--space-6);
   border-radius: var(--radius-lg);
   background-color: var(--color-cream-alt);
   border: 1.5px solid rgba(25, 44, 70, 0.18);
+}
+
+.service-group--students::before {
+  content: "";
+  position: absolute;
+  top: calc(100% + 0.75rem);
+  left: 50%;
+  width: 2.5px;
+  height: 2.5rem;
+  background-color: var(--color-navy);
+  transform: translateX(-50%);
+}
+
+.service-group--students::after {
+  content: "";
+  position: absolute;
+  top: calc(100% + 2.75rem);
+  left: 50%;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-right: 2.5px solid var(--color-navy);
+  border-bottom: 2.5px solid var(--color-navy);
+  transform: translateX(-50%) rotate(45deg);
 }
 
 .service-group--speaking {
@@ -610,12 +634,12 @@ a:hover {
 
 .journey-ribbon {
   padding: var(--space-12) 0 0;
-  text-align: center;
+  text-align: left;
 }
 
 .journey-ribbon-heading {
   display: block;
-  max-width: 24ch;
+  max-width: none;
   background-color: transparent;
   color: var(--color-navy);
   font-family: var(--font-heading);
@@ -624,9 +648,9 @@ a:hover {
   letter-spacing: -0.01em;
   line-height: 1.22;
   text-transform: none;
-  text-wrap: balance;
+  text-align: left;
   padding: 0;
-  margin: 0 auto;
+  margin: 0;
   clip-path: none;
 }
 
@@ -634,30 +658,37 @@ a:hover {
   content: "";
   display: block;
   width: 64px;
-  height: 2.5px;
+  height: 3px;
   background-color: var(--color-gold);
   border-radius: 999px;
-  margin: var(--space-5) auto 0;
+  margin: var(--space-4) 0 0;
 }
 
 .services-steps-body {
-  padding: var(--space-10) 0 var(--space-16);
+  padding: var(--space-8) 0 var(--space-16);
 }
 
-.steps-list.services-steps-list {
+.services-steps-section .steps-list.services-steps-list {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 2.25rem;
   align-items: stretch;
-  margin-top: 0;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.services-steps-list .step-card {
+.services-steps-section .services-steps-list .step-card {
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 0;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
   background-color: var(--color-white);
   border: 1px solid rgba(25, 44, 70, 0.08);
   border-left: 1px solid rgba(25, 44, 70, 0.08);
@@ -666,7 +697,7 @@ a:hover {
   box-shadow: 0 8px 24px rgba(25, 44, 70, 0.08), 0 2px 6px rgba(25, 44, 70, 0.04);
 }
 
-.services-steps-list .step-card:not(:last-child)::after {
+.services-steps-section .services-steps-list .step-card:not(:last-child)::after {
   content: "\2192";
   position: absolute;
   top: 50%;
@@ -679,18 +710,18 @@ a:hover {
   pointer-events: none;
 }
 
-.services-steps-list .step-number {
-  width: 38px;
-  height: 38px;
+.services-steps-section .services-steps-list .step-number {
+  width: 40px;
+  height: 40px;
   margin-bottom: var(--space-4);
   background-color: var(--color-navy);
   border: none;
   color: var(--color-white);
-  font-size: 0.95rem;
+  font-size: 1rem;
   font-weight: 700;
 }
 
-.services-steps-list .step-title {
+.services-steps-section .services-steps-list .step-title {
   min-height: 0;
   display: block;
   font-size: 1.125rem;
@@ -698,28 +729,37 @@ a:hover {
   line-height: 1.3;
 }
 
-.services-steps-list .step-card p {
-  font-size: 0.9375rem;
-  line-height: 1.58;
+.services-steps-section .services-steps-list .step-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
   color: var(--color-charcoal);
   margin: 0;
 }
 
 @media (max-width: 1024px) {
-  .steps-list.services-steps-list {
+  .services-steps-section .steps-list.services-steps-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--space-5);
   }
 
-  .services-steps-list .step-card:not(:last-child)::after {
+  .services-steps-section .services-steps-list .step-card:not(:last-child)::after {
     display: none;
   }
 }
 
 @media (max-width: 960px) {
+  .services-offerings-section {
+    padding-bottom: var(--space-10);
+  }
+
   .services-offerings-grid {
     grid-template-columns: minmax(0, 1fr);
     margin-bottom: 0;
+  }
+
+  .service-group--students::before,
+  .service-group--students::after {
+    display: none;
   }
 }
 
@@ -746,15 +786,15 @@ a:hover {
   }
 
   .services-steps-body {
-    padding: var(--space-8) 0 var(--space-12);
+    padding: var(--space-6) 0 var(--space-12);
   }
 
-  .steps-list.services-steps-list {
+  .services-steps-section .steps-list.services-steps-list {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-4);
   }
 
-  .services-steps-list .step-card {
+  .services-steps-section .services-steps-list .step-card {
     padding: var(--space-5);
   }
 }
