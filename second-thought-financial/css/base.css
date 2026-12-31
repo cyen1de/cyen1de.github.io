@@ -499,11 +499,11 @@ a:hover {
   padding: var(--space-6);
   border-radius: var(--radius-lg);
   background-color: var(--color-cream-alt);
-  border: 1.5px solid rgba(133, 96, 30, 0.22);
+  border: 1.5px solid rgba(25, 44, 70, 0.18);
 }
 
 .service-group--speaking {
-  border-color: rgba(25, 44, 70, 0.18);
+  border-color: rgba(133, 96, 30, 0.24);
 }
 
 .service-group-label {
@@ -516,14 +516,14 @@ a:hover {
   letter-spacing: 0.02em;
   line-height: 1.35;
   color: var(--color-navy);
-  background-color: rgba(214, 163, 74, 0.24);
-  border: 1px solid rgba(133, 96, 30, 0.24);
+  background-color: rgba(25, 44, 70, 0.11);
+  border: 1px solid rgba(25, 44, 70, 0.18);
   border-radius: var(--radius-pill);
 }
 
 .service-group--speaking .service-group-label {
-  background-color: rgba(25, 44, 70, 0.11);
-  border-color: rgba(25, 44, 70, 0.18);
+  background-color: rgba(214, 163, 74, 0.24);
+  border-color: rgba(133, 96, 30, 0.24);
 }
 
 .service-group-cards {
@@ -539,7 +539,7 @@ a:hover {
   min-width: 0;
   background-color: var(--color-white);
   border: 1px solid rgba(25, 44, 70, 0.09);
-  border-top: 6px solid var(--color-gold);
+  border-top: 6px solid var(--color-navy);
   border-radius: 14px;
   padding: var(--space-6);
   box-shadow: 0 8px 24px rgba(25, 44, 70, 0.09), 0 2px 6px rgba(25, 44, 70, 0.05);
@@ -553,11 +553,13 @@ a:hover {
 
 .services-offerings-grid .service-group--speaking .card.service-card {
   flex: 1;
-  border-top: 6px solid var(--color-navy);
+  border-top: 6px solid var(--color-gold);
 }
 
 .services-offerings-grid .card.service-card p {
-  margin-bottom: var(--space-5);
+  font-size: 0.96rem;
+  line-height: 1.6;
+  margin-bottom: var(--space-6);
 }
 
 .services-offerings-grid .btn.service-card-button {
@@ -571,26 +573,30 @@ a:hover {
   text-decoration: none;
 }
 
-.services-offerings-grid .btn.service-card-button--gold {
-  background-color: rgba(214, 163, 74, 0.14);
-  border: 2px solid var(--color-gold);
-}
-
-.services-offerings-grid .btn.service-card-button--gold:hover {
-  background-color: var(--color-gold);
-  border-color: var(--color-gold);
-  color: var(--color-navy);
-}
-
+.services-offerings-grid .service-group--students .btn.service-card-button,
 .services-offerings-grid .btn.service-card-button--navy {
   background-color: rgba(25, 44, 70, 0.08);
   border: 2px solid var(--color-navy);
 }
 
+.services-offerings-grid .service-group--students .btn.service-card-button:hover,
 .services-offerings-grid .btn.service-card-button--navy:hover {
   background-color: var(--color-navy);
   border-color: var(--color-navy);
   color: var(--color-white);
+}
+
+.services-offerings-grid .service-group--speaking .btn.service-card-button,
+.services-offerings-grid .btn.service-card-button--gold {
+  background-color: rgba(214, 163, 74, 0.14);
+  border: 2px solid var(--color-gold);
+}
+
+.services-offerings-grid .service-group--speaking .btn.service-card-button:hover,
+.services-offerings-grid .btn.service-card-button--gold:hover {
+  background-color: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-navy);
 }
 
 .services-connector {
@@ -599,7 +605,7 @@ a:hover {
   left: calc((100% - var(--space-6)) / 3);
   width: 2.5px;
   height: 2.25rem;
-  background-color: var(--color-gold);
+  background-color: var(--color-navy);
   transform: translateX(-50%);
 }
 
@@ -609,8 +615,8 @@ a:hover {
   left: 50%;
   width: 0.55rem;
   height: 0.55rem;
-  border-right: 2.5px solid var(--color-gold);
-  border-bottom: 2.5px solid var(--color-gold);
+  border-right: 2.5px solid var(--color-navy);
+  border-bottom: 2.5px solid var(--color-navy);
   content: "";
   transform: translateX(-50%) rotate(45deg);
 }
