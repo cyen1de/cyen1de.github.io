@@ -494,23 +494,30 @@ a:hover {
 }
 
 .service-group {
-  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-5);
   border-radius: var(--radius-lg);
 }
 
 .service-group--students {
   background-color: var(--color-cream-alt);
+  border: 1px solid rgba(133, 96, 30, 0.28);
 }
 
 .service-group--speaking {
   background-color: var(--color-navy);
+  border: 1px solid var(--color-navy);
 }
 
 .service-group-label {
-  margin: 0 0 var(--space-5);
+  margin: 0 0 var(--space-4);
   text-align: center;
+  font-size: var(--text-table-th);
   font-weight: 700;
+  letter-spacing: 0.02em;
   line-height: 1.35;
+  color: var(--color-navy);
 }
 
 .service-group--speaking .service-group-label {
@@ -519,7 +526,20 @@ a:hover {
 
 .service-group-cards {
   display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-5);
+  flex: 1 0 auto;
+}
+
+.service-group-cards .card,
+.service-group--speaking .card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.service-group--students .card {
+  border-top: 4px solid var(--color-gold);
 }
 
 .services-connector {
@@ -602,7 +622,27 @@ a:hover {
   line-height: 1.3;
 }
 
+@media (max-width: 960px) {
+  .services-offerings-grid {
+    grid-template-columns: minmax(0, 1fr);
+    margin-bottom: 0;
+  }
+
+  .services-connector {
+    display: none;
+  }
+}
+
 @media (max-width: 640px) {
+  .service-group {
+    padding: var(--space-4);
+  }
+
+  .service-group-cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-4);
+  }
+
   .journey-ribbon {
     padding: var(--space-8) 0 0;
   }
@@ -622,21 +662,6 @@ a:hover {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-3);
     padding: var(--space-5);
-  }
-}
-
-@media (max-width: 680px) {
-  .services-offerings-grid {
-    grid-template-columns: minmax(0, 1fr);
-    margin-bottom: 0;
-  }
-
-  .service-group {
-    padding: var(--space-5);
-  }
-
-  .services-connector {
-    display: none;
   }
 }
 
