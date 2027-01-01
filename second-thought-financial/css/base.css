@@ -853,32 +853,38 @@ a:hover {
 
 @media (max-width: 600px) {
   .hero-banner .article-meta.article-meta--byline {
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 0.35rem 0.5rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
     font-size: var(--text-label);
   }
 
+  .hero-banner .article-meta--byline .article-meta-dot--author {
+    display: none;
+  }
+
   .hero-banner .article-meta--byline .article-byline-dates {
-    display: contents;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.45rem;
+    font-size: clamp(0.72rem, 3.1vw, 0.8125rem);
   }
 
   .hero-banner .article-meta--byline .article-meta-sep {
-    display: none;
+    display: inline;
   }
 
   .hero-banner .article-meta--byline .article-byline-updated {
-    flex-basis: 100%;
+    flex-basis: auto;
   }
 
   .updated-label-desktop {
-    display: none;
+    display: inline;
   }
 
   .updated-label-mobile {
-    display: inline;
+    display: none;
   }
 }
 
