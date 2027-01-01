@@ -831,7 +831,7 @@ a:hover {
 /* Article Key Takeaways, Callouts & Internal List Spacing */
 .article-body .key-takeaways {
   padding: var(--space-6) var(--space-8);
-  margin: var(--space-7) 0;
+  margin: var(--space-6) 0;
 }
 
 .article-body .key-takeaways::before,
