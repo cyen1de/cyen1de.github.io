@@ -827,3 +827,63 @@ a:hover {
     padding: var(--space-6) 0 var(--space-8);
   }
 }
+
+/* Article Key Takeaways, Callouts & Internal List Spacing */
+.article-body .key-takeaways {
+  padding: var(--space-6) var(--space-8);
+  margin: var(--space-7) 0;
+}
+
+.article-body .key-takeaways::before,
+.article-body .key-takeaways::after {
+  width: 32px;
+  height: 32px;
+}
+
+.article-body .key-takeaways::before {
+  border-top-width: 2.5px;
+  border-left-width: 2.5px;
+}
+
+.article-body .key-takeaways::after {
+  border-bottom-width: 2.5px;
+  border-right-width: 2.5px;
+}
+
+.article-body .key-takeaways-title {
+  margin: 0 0 var(--space-3);
+}
+
+.article-body .key-takeaways ul,
+.article-body .key-takeaways ol {
+  margin: 0;
+  padding-left: var(--space-5);
+}
+
+.article-body .key-takeaways li {
+  margin-bottom: 0.625rem;
+}
+
+.article-body .key-takeaways li:last-child {
+  margin-bottom: 0;
+}
+
+.article-body .callout ul:last-child,
+.article-body .callout ol:last-child,
+.accordion-body ul:last-child,
+.accordion-body ol:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .article-body .key-takeaways {
+    padding: var(--space-5) var(--space-5);
+    margin: var(--space-6) 0;
+  }
+
+  .article-body .key-takeaways::before,
+  .article-body .key-takeaways::after {
+    width: 24px;
+    height: 24px;
+  }
+}
