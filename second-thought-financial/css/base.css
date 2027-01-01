@@ -828,6 +828,56 @@ a:hover {
   }
 }
 
+/* Responsive Article Byline (Single-Line Desktop, Two-Line Mobile) */
+.article-meta {
+  gap: var(--space-3);
+}
+
+.article-byline-dates {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.article-meta-sep::before {
+  content: "\2022";
+  color: var(--color-gold);
+}
+
+.updated-label-mobile {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .article-meta--byline {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+
+  .article-meta--byline .article-meta-dot--author {
+    display: none;
+  }
+
+  .article-byline-dates {
+    gap: 0.5rem;
+  }
+
+  .article-meta-sep::before {
+    content: "|";
+    color: rgba(245, 242, 235, 0.55);
+  }
+
+  .updated-label-desktop {
+    display: none;
+  }
+
+  .updated-label-mobile {
+    display: inline;
+  }
+}
+
 /* Article Key Takeaways, Callouts & Internal List Spacing */
 .article-body .key-takeaways {
   padding: var(--space-6) var(--space-8);
