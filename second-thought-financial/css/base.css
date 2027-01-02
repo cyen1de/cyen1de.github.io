@@ -387,19 +387,15 @@ a:hover {
 }
 
 .founder-experience {
-  margin-top: var(--space-6);
+  margin-top: var(--space-10);
 }
 
 .founder-connector {
-  width: 2px;
-  height: 40px;
-  margin: 0 auto var(--space-6);
-  background-color: rgba(214, 163, 74, 0.7);
-  border-radius: 999px;
+  display: none;
 }
 
 .founder-experience .section-header {
-  margin-bottom: var(--space-8);
+  margin-bottom: var(--space-6);
 }
 
 .founder-experience .section-header h2 {
@@ -462,16 +458,11 @@ a:hover {
 
 @media (max-width: 640px) {
   .founder-experience {
-    margin-top: var(--space-5);
-  }
-
-  .founder-connector {
-    height: 32px;
-    margin-bottom: var(--space-5);
+    margin-top: var(--space-8);
   }
 
   .founder-experience .section-header {
-    margin-bottom: var(--space-6);
+    margin-bottom: var(--space-5);
   }
 
   .founder-experience .experience-header {
