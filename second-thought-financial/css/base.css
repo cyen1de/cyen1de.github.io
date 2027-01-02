@@ -353,6 +353,30 @@ a:hover {
   }
 }
 
+/* Compact Mission & Vision Cards (About Page) */
+section[aria-labelledby="mission-heading"] .grid-2 {
+  gap: var(--space-5);
+}
+
+section[aria-labelledby="mission-heading"] .card {
+  padding: var(--space-5) var(--space-6);
+}
+
+section[aria-labelledby="mission-heading"] .card h3 {
+  margin-bottom: var(--space-2);
+}
+
+section[aria-labelledby="mission-heading"] .card p {
+  margin-bottom: 0;
+  line-height: 1.55;
+}
+
+@media (max-width: 640px) {
+  section[aria-labelledby="mission-heading"] .card {
+    padding: var(--space-4) var(--space-5);
+  }
+}
+
 /* Connected Founder Bio & Community Involvement (About Page) */
 .founder-section .about-bio-grid {
   display: grid;
