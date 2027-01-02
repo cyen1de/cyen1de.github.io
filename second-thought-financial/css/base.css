@@ -394,11 +394,15 @@ a:hover {
   display: none;
 }
 
-.founder-experience .section-header {
+.founder-section .founder-experience .section-header {
+  max-width: none;
+  margin-left: calc(290px + var(--space-10));
+  margin-right: 0;
   margin-bottom: var(--space-6);
+  text-align: left;
 }
 
-.founder-experience .section-header h2 {
+.founder-section .founder-experience .section-header h2 {
   margin-bottom: 0;
 }
 
@@ -454,6 +458,12 @@ a:hover {
     grid-column: 1;
     grid-row: 3;
   }
+
+  .founder-section .founder-experience .section-header {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
 }
 
 @media (max-width: 640px) {
@@ -461,7 +471,7 @@ a:hover {
     margin-top: var(--space-4);
   }
 
-  .founder-experience .section-header {
+  .founder-section .founder-experience .section-header {
     margin-bottom: var(--space-5);
   }
 
