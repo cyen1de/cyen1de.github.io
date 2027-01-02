@@ -387,7 +387,7 @@ a:hover {
 }
 
 .founder-experience {
-  margin-top: var(--space-10);
+  margin-top: var(--space-4);
 }
 
 .founder-connector {
@@ -458,7 +458,7 @@ a:hover {
 
 @media (max-width: 640px) {
   .founder-experience {
-    margin-top: var(--space-8);
+    margin-top: var(--space-4);
   }
 
   .founder-experience .section-header {
