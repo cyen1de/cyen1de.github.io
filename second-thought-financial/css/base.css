@@ -380,8 +380,8 @@ section[aria-labelledby="mission-heading"] .card p {
 /* Connected Founder Bio & Community Involvement (About Page) */
 .founder-section .about-bio-grid {
   display: grid;
-  grid-template-columns: 245px minmax(0, 1fr);
-  grid-template-rows: auto 1fr;
+  grid-template-columns: 290px minmax(0, 1fr);
+  grid-template-rows: 1fr auto auto 1fr;
   column-gap: var(--space-10);
   row-gap: 0;
   align-items: start;
@@ -389,21 +389,21 @@ section[aria-labelledby="mission-heading"] .card p {
 
 .founder-section .founder-photo-wrap {
   grid-column: 1;
-  grid-row: 1 / 3;
+  grid-row: 1 / 5;
   align-self: center;
-  max-width: 245px;
+  max-width: 290px;
   width: 100%;
 }
 
 .founder-section .founder-heading {
   grid-column: 2;
-  grid-row: 1;
+  grid-row: 2;
   margin-bottom: var(--space-4);
 }
 
 .founder-section .founder-bio-text {
   grid-column: 2;
-  grid-row: 2;
+  grid-row: 3;
 }
 
 .founder-section .founder-bio-text p {
@@ -420,7 +420,7 @@ section[aria-labelledby="mission-heading"] .card p {
 
 .founder-section .founder-experience .section-header {
   max-width: none;
-  margin-left: calc(245px + var(--space-10));
+  margin-left: calc(290px + var(--space-10));
   margin-right: 0;
   margin-bottom: var(--space-6);
   text-align: left;
